@@ -113,6 +113,20 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://tamperemove.fi/services/emergency-moving.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/emergency-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/pikamuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/emergency-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/pikamuutto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/emergency-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/pikamuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/emergency-moving.html"/>
+  </url>
+  <url>
     <loc>https://tamperemove.fi/services/van-and-driver.html</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/van-and-driver.html"/>
@@ -559,5 +573,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/moving-checklist.html"/>
     <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/muuttolista.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/moving-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/terms.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/ehdot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/terms.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/ehdot.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/ehdot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/terms.html"/>
   </url>
 </urlset>

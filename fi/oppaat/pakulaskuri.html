@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pakulaskuri: mahtuuko muutto yhteen autoon? | TampereMove</title>
-    <meta name="description" content="Napauta huonekalut autoon ja katso, tarvitsetko 10 m³:n vai 15 m³:n auton tai kaksi kuormaa. Ilmainen muuton tilavuuslaskuri.">
+    <meta name="description" content="Napauta huonekalut autoon ja katso, mahtuuko kaikki 15 m³:n autoon vai tarvitaanko kaksi kuormaa. Ilmainen muuton tilavuuslaskuri.">
     <link rel="canonical" href="https://tamperemove.fi/fi/oppaat/pakulaskuri.html">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/van-size-calculator.html">
     <link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/pakulaskuri.html">
@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
     <meta property="og:title" content="Pakulaskuri: mahtuuko muutto yhteen autoon? | TampereMove">
-    <meta property="og:description" content="Napauta huonekalut autoon ja katso, tarvitsetko 10 m³:n vai 15 m³:n auton tai kaksi kuormaa. Ilmainen muuton tilavuuslaskuri.">
+    <meta property="og:description" content="Napauta huonekalut autoon ja katso, mahtuuko kaikki 15 m³:n autoon vai tarvitaanko kaksi kuormaa. Ilmainen muuton tilavuuslaskuri.">
     <meta property="og:url" content="https://tamperemove.fi/fi/oppaat/pakulaskuri.html">
     <meta property="og:locale" content="fi_FI">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
@@ -52,7 +52,7 @@
  ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="../../styles.css">
     <script>
         (function () {
             var saved = null;
@@ -60,7 +60,7 @@
             document.documentElement.setAttribute('data-theme', saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
         })();
     </script>
-    <script src="/consent.js" defer></script>
+    <script src="../../consent.js" defer></script>
 </head>
 <body class="page">
     <header>
@@ -82,17 +82,18 @@
 <div id="items" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px"></div>
 <p style="margin-top:14px"><button type="button" class="btn btn-secondary" id="reset" style="width:auto">Tyhjennä auto</button></p>
         <a href="/fi/#bookingForm" class="btn-primary">Varaa muutto</a>
-<h2>Miten tulosta luetaan</h2><p>Autoa ei voi pakata viimeistä senttiä myöten täyteen, joten laskuri jättää noin 15 % tilasta vapaaksi. Pitkät sohvat, korkeat kaapit ja särkyvät tavarat tarvitsevat enemmän väljyyttä. Jos olet lähellä rajaa, valitse isompi auto.</p>
+        <p class="quick-contact" style="text-align:center;margin-top:14px">Helpoiten: <a href="tel:+358449318824" style="color:#16A34A;font-weight:700">soita +358 44 931 8824</a> tai <a href="https://wa.me/358449318824?text=Hei%21%20Haluaisin%20varata%20muuton.%20Mist%C3%A4%3A%20/%20Mihin%3A%20/%20P%C3%A4iv%C3%A4%20ja%20aika%3A" target="_blank" rel="noopener" style="color:#16A34A;font-weight:700">lähetä WhatsApp</a>. Vastaamme 24/7.<br><span style="font-size:13px">Meillä ei tällä hetkellä ole vastuu- eikä muuttovakuutusta. <a href="/fi/ehdot.html#vakuutus" style="color:#16A34A;font-weight:600">Mitä se tarkoittaa sinulle</a></span></p>
+<h2>Miten tulosta luetaan</h2><p>Autoa ei voi pakata viimeistä senttiä myöten täyteen, joten laskuri jättää noin 15 % tilasta vapaaksi. Pitkät sohvat, korkeat kaapit ja särkyvät tavarat tarvitsevat enemmän väljyyttä. Jos olet lähellä rajaa, soita, niin tarkistamme asian yhdessä.</p>
 <script>
 (function(){
- var I=[["📦", "Muuttolaatikko", 0.07], ["🛏️", "Yhden hengen sänky", 0.9], ["🛏️", "Parisänky", 1.6], ["🛋️", "2 hengen sohva", 1.5], ["🛋️", "3 hengen sohva", 2.1], ["💺", "Nojatuoli", 0.8], ["🚪", "Vaatekaappi", 1.4], ["📚", "Kirjahylly", 0.6], ["🖥️", "Työpöytä", 0.6], ["🍽️", "Ruokapöytä", 0.8], ["🪑", "Tuoli", 0.2], ["🧺", "Pesukone", 0.4], ["🧊", "Jääkaappi", 0.8], ["📺", "Televisio", 0.2], ["🚲", "Polkupyörä", 0.6], ["🪴", "Iso kasvi", 0.2]],L={"empty": "Lisää tavarasi ja katso, miten auto täyttyy.", "small": "Tämän pitäisi mahtua 10 m³:n autoon.", "big": "Valitse 15 m³:n auto, jossa on mukana muuttomies.", "two": "Tästä tulee luultavasti kaksi kuormaa. Soita, niin suunnitellaan."},n=I.map(function(){return 0}),C=['#22C55E','#3B82F6','#D9A066','#F59E0B','#8B5CF6','#EC4899','#14B8A6','#94A3B8'];
+ var I=[["📦", "Muuttolaatikko", 0.07], ["🛏️", "Yhden hengen sänky", 0.9], ["🛏️", "Parisänky", 1.6], ["🛋️", "2 hengen sohva", 1.5], ["🛋️", "3 hengen sohva", 2.1], ["💺", "Nojatuoli", 0.8], ["🚪", "Vaatekaappi", 1.4], ["📚", "Kirjahylly", 0.6], ["🖥️", "Työpöytä", 0.6], ["🍽️", "Ruokapöytä", 0.8], ["🪑", "Tuoli", 0.2], ["🧺", "Pesukone", 0.4], ["🧊", "Jääkaappi", 0.8], ["📺", "Televisio", 0.2], ["🚲", "Polkupyörä", 0.6], ["🪴", "Iso kasvi", 0.2]],L={"empty": "Lisää tavarasi ja katso, miten auto täyttyy.", "small": "Mahtuu helposti 15 m³:n autoomme.", "big": "Mahtuu 15 m³:n autoomme. Tälle määrälle kaksi tai kolme tekijää on nopeampi valinta.", "two": "Tästä tulee luultavasti kaksi kuormaa. Soita, niin suunnitellaan."},n=I.map(function(){return 0}),C=['#22C55E','#3B82F6','#D9A066','#F59E0B','#8B5CF6','#EC4899','#14B8A6','#94A3B8'];
  var box=document.getElementById('items');
  I.forEach(function(it,i){var d=document.createElement('div');d.style.cssText='display:flex;align-items:center;gap:8px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--text-main)';
   d.innerHTML='<span style="flex:1">'+it[0]+' '+it[1]+'</span><button type="button" class="utility-btn" aria-label="− '+it[1]+'">−</button><b style="min-width:22px;text-align:center">0</b><button type="button" class="utility-btn" aria-label="+ '+it[1]+'">+</button>';
   var b=d.querySelectorAll('button');b[0].onclick=function(){n[i]=Math.max(0,n[i]-1);draw()};b[1].onclick=function(){n[i]=Math.min(99,n[i]+1);draw()};box.appendChild(d)});
  function draw(){var v=0;I.forEach(function(it,i){v+=n[i]*it[2];box.children[i].querySelector('b').textContent=n[i]});
   document.getElementById('vol').textContent=v.toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
-  document.getElementById('msg').textContent=v===0?L.empty:v<=8.5?L.small:v<=12.75?L.big:L.two;
+  document.getElementById('msg').textContent=v===0?L.empty:v<=7?L.small:v<=12.75?L.big:L.two;
   var x=16,s='',full=348;I.forEach(function(it,i){for(var k=0;k<n[i];k++){var w=it[2]/15*full;if(x+w>364)w=364-x;if(w<=0)return;s+='<rect x="'+x+'" y="27" width="'+Math.max(1,w-1.5)+'" height="121" rx="2" fill="'+C[i%C.length]+'"/>';if(w>20)s+='<text x="'+(x+w/2)+'" y="95" font-size="18" text-anchor="middle">'+it[0]+'</text>';x+=w}});
   document.getElementById('load').innerHTML=s}
  document.getElementById('reset').onclick=function(){n=n.map(function(){return 0});draw()};draw();
@@ -129,7 +130,7 @@
             <h4> &copy; 2026 TampereMove on <a class="footer-copyright-link" href="https://tyozy.com/">Tyozyn</a> muuttopalvelu<br> (Y-tunnus 3549202-5)</h4>
             <h4>Asuntomuutot, huonekalukuljetukset ja muuttoapu Tampereella, Pirkanmaalla ja lähikunnissa.</h4>
 
-            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a><br><br>
+            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/ehdot.html">Sopimusehdot</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script src="/consent.js" defer></script>
+    <script src="consent.js" defer></script>
     <meta charset="UTF-8">
     <script>
     try {
@@ -10,7 +10,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TampereMove — Affordable Moving Service Tampere | Halpa Muuttoauto & Muuttoapu Muuttopalvelu Kuljetus</title>
-    <meta name="description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed flat rates €90/h or €120/h. No hidden fees. Book online or call us directly!">
+    <meta name="description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
     <meta name="keywords" content="muuttoauto Tampere, moving service Tampere, halpa muutto Tampere, muuttoapu, opiskelijamuutto, van and driver, cheap moving Tampere, Pirkanmaa moving, muuttopalvelu Tampere">
     <link rel="canonical" href="https://tamperemove.fi/">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/">
@@ -19,7 +19,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
     <meta property="og:title" content="TampereMove — Affordable Moving Service Tampere | Halpa Muuttoauto &amp; Muuttoapu Muuttopalvelu Kuljetus">
-    <meta property="og:description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed flat rates €90/h or €120/h. No hidden fees. Book online or call us directly!">
+    <meta property="og:description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
     <meta property="og:url" content="https://tamperemove.fi/">
     <meta property="og:locale" content="en_GB">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
@@ -51,17 +51,14 @@
       "image": "https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp",
       "telephone": "+358449318824",
       "email": "tyozyoy@gmail.com",
-      "priceRange": "€90–€120 / h",
+      "priceRange": "€100–€155 / h",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Insinöörinkatu 60 C 240",
+        "postalCode": "33720",
         "addressLocality": "Tampere",
         "addressRegion": "Pirkanmaa",
         "addressCountry": "FI"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 61.4978,
-        "longitude": 23.761
       },
       "areaServed": [
         {
@@ -106,7 +103,7 @@
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": 90,
+            "price": 100,
             "priceCurrency": "EUR",
             "unitCode": "HUR",
             "valueAddedTaxIncluded": true
@@ -116,23 +113,59 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Driver + Van + Helper"
+            "name": "Driver + Van + 1 Helper"
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": 120,
+            "price": 135,
+            "priceCurrency": "EUR",
+            "unitCode": "HUR",
+            "valueAddedTaxIncluded": true
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Driver + Van + 2 Helpers"
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 155,
             "priceCurrency": "EUR",
             "unitCode": "HUR",
             "valueAddedTaxIncluded": true
           }
         }
-      ]
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://tamperemove.fi/#faq",
       "inLanguage": "en",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are my belongings insured during the move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not by us. We do not currently have liability insurance or moving insurance. We are still responsible for damage as Finnish law says, and compensation for goods is normally limited to €20 per kilogram. Check whether your own home insurance covers moving, and carry valuable items yourself."
+          }
+        },
         {
           "@type": "Question",
           "name": "When exactly does my hourly billing start and stop?",
@@ -146,7 +179,7 @@
           "name": "What happens if my move takes a fraction of an hour (e.g., 2 hr 30 min)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We have a 1-hour minimum charge. After the first hour, we bill in 30-minute increments. If your move takes 2 hours and 30 minutes, you pay for 2.5 hours."
+            "text": "There is no minimum booking time. The first hour is billed in full, and after that we bill in 30-minute increments. If your move takes 2 hours and 30 minutes, you pay for 2.5 hours."
           }
         },
         {
@@ -162,7 +195,7 @@
           "name": "Can I request multiple drop-off stops along my moving route?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a recycling centre or a storage unit, even during the move itself."
+            "text": "Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a reuse centre or a storage unit, even during the move itself."
           }
         }
       ]
@@ -170,7 +203,14 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css">
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('tampereMoveTheme'); } catch (e) {}
+            document.documentElement.setAttribute('data-theme', saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+        })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
     <style>
     .lang-suggest { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; align-items: center; padding: 10px 24px; font-size: 14px; background: var(--bg-card); border-bottom: 1px solid var(--border); color: var(--text-main); }
     .lang-suggest[hidden] { display: none; }
@@ -208,7 +248,7 @@
         <section class="hero">
             <div class="hero-flex">
                 <div class="hero-text">
-                    <span class="seo-badge">Fixed Hourly Moving Rates • Pirkanmaa Area</span>
+                    <span class="seo-badge">Fixed Hourly Moving Rates • Pirkanmaa Area • 24/7</span>
 
                     <h1>
                         Straightforward Moving Services in Tampere with <span>Flat Fees</span>
@@ -217,10 +257,12 @@
                     <p>Simple, reliable local moving help with zero surprise charges. No staircase fees, no complex custom quotation wait times. Just pick your plan and go.</p>
                     <div class="cta-group">
                         <a href="#book" class="btn btn-primary">Book Your Move Now</a>
+                        <a href="tel:+358449318824" class="btn btn-secondary">📞 Call 24/7</a>
+                        <a href="https://wa.me/358449318824?text=Hi%21%20I%20would%20like%20to%20book%20a%20move.%20From%3A%20/%20To%3A%20/%20Date%20and%20time%3A" class="btn btn-secondary" target="_blank" rel="noopener">💬 WhatsApp</a>
                     </div>
                 </div>
                 <div class="hero-logo-wrapper">
-                    <img src="/assets/tamperemove-logo-560.webp" width="560" height="560" fetchpriority="high"
+                    <img src="assets/tamperemove-logo-560.webp" width="560" height="560" fetchpriority="high"
                          alt="TampereMove Muuttopalvelu Tampere — Luotettava muuttoauto ja halpa muuttoapu Pirkanmaa"
                          class="hero-brand-logo">
                 </div>
@@ -234,7 +276,7 @@
                 </div>
                 <div class="prop-text">
                     <h4>No Extra Fees</h4>
-                    <p>We do not charge extra for heavy steps, elevators, or weekends. The rate stays the same.</p>
+                    <p>No extra charge for moving at night, on holidays or weekends, or for carrying through staircases. The rate stays the same.</p>
                 </div>
             </div>
             <div class="prop-item">
@@ -252,7 +294,7 @@
                 </div>
                 <div class="prop-text">
                     <h4>Simple 30-Minute Billing</h4>
-                    <p>After the 1-hour minimum, we bill in 30-minute increments. Nothing hidden.</p>
+                    <p>No minimum booking hours. The first hour is billed in full, then in 30-minute increments.</p>
                 </div>
             </div>
         </section>
@@ -260,16 +302,17 @@
 
         <section class="trust-proof-section">
             <div class="proof-grid">
-                <div class="proof-image-wrapper">
-                    <img src="/assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
+                <figure class="proof-image-wrapper" style="margin:0">
+                    <img src="assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
                          alt="Professional home, apartment, office and university moving services by Tampere Move in Tampere"
                          class="proof-img" loading="lazy">
-                </div>
+                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Illustrative image</figcaption>
+                </figure>
 
                 <div class="proof-text-side">
 
                     <span class="proof-mini-title">
-                        Trusted for Home, Apartment & Office Moves in Tampere
+                        Home, Apartment & Office Moves in Tampere
                     </span>
 
                     <h3>
@@ -290,7 +333,7 @@
                         </li>
 
                         <li>
-                            <span>✔</span> Trusted by businesses, universities and private customers
+                            <span>✔</span> Moves for businesses, students and private customers
                         </li>
 
                         <li>
@@ -298,7 +341,7 @@
                         </li>
 
                         <li>
-                            <span>✔</span> Modern moving trucks and professional moving equipment
+                            <span>✔</span> Large 15 m³ vans and proper moving equipment
                         </li>
 
                         <li>
@@ -312,11 +355,12 @@
 
         <section class="trust-proof-section">
             <div class="proof-grid">
-                <div class="proof-image-wrapper">
-                    <img src="/assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
-                         alt="Professional movers using modern moving trucks for apartment, home and office relocation in Tampere"
+                <figure class="proof-image-wrapper" style="margin:0">
+                    <img src="assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
+                         alt="Professional movers using moving vans for apartment, home and office relocation in Tampere"
                          class="proof-img" loading="lazy">
-                </div>
+                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Illustrative image</figcaption>
+                </figure>
 
                 <div class="proof-text-side">
 
@@ -329,7 +373,7 @@
                     </h3>
 
                     <p>
-                        Moving is about more than transporting belongings from one address to another. It requires planning, experience and the right equipment to protect your property while saving valuable time. Whether you're moving to a new apartment, relocating your family home or transferring an office or business, Tampere Move provides experienced movers, spacious commercial moving trucks and professional lifting equipment to ensure every move is completed safely and efficiently.
+                        Moving is about more than transporting belongings from one address to another. It requires planning, experience and the right equipment to protect your property while saving valuable time. Whether you're moving to a new apartment, relocating your family home or transferring an office or business, Tampere Move provides experienced movers, spacious 15 m³ moving vans and professional lifting equipment to ensure every move is completed safely and efficiently.
                     </p>
 
                     <ul class="proof-bullets">
@@ -338,11 +382,11 @@
                         </li>
 
                         <li>
-                            <span>✔</span> Large moving trucks for faster and more efficient relocations
+                            <span>✔</span> Large 15 m³ vans for faster and more efficient relocations
                         </li>
 
                         <li>
-                            <span>✔</span> Professional movers trained in safe furniture handling
+                            <span>✔</span> Careful handling of your furniture
                         </li>
 
                         <li>
@@ -364,39 +408,66 @@
 
 
 
-        <h2 class="section-title" id="pricing">Choose From Only 2 Simple Plans</h2>
+        <h2 class="section-title" id="pricing">Choose From 3 Simple Plans</h2>
         <p class="section-subtitle">Straightforward rates designed to make budgeting easy for everyone. <br>No hidden charges or surprises later.</p>
 
         <section class="grid">
             <div class="card">
                 <div class="card-header">
                     <h3><span>Driver + Large Van</span></h3>
-                    <p>Best for DIY movers who pack themselves but need space and transportation.</p>
-                    <div class="price">€90 <span>/ hour (including VAT)</span></div>
+                    <p>Best for small moves. You carry together with the driver.</p>
+                    <div class="price">€100 <span>/ hour (including VAT)</span></div>
                 </div>
                 <ul class="features-list">
-                    <li>Clean, spacious 10m³ moving van</li>
-                    <li>Professional driver who loads & secures cargo</li>
+                    <li>Large 15m³ moving van</li>
+                    <li>Professional driver who helps you load, carry and unload</li>
                     <li>Free use of moving blankets, straps & dollies</li>
-                    <li>No extra fees for weekend or evening bookings</li>
+                    <li>No extra charge for nights or holidays</li>
                 </ul>
-                <button type="button" class="btn btn-secondary" onclick="selectPlanAndScroll('van')">Select Van + Driver</button>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Select Van + Driver</button>
             </div>
-
             <div class="card" style="border-color: var(--primary);">
                 <div class="card-header">
-                    <h3><span>Driver + Van + Helper</span></h3>
-                    <p>Best when you want total peace of mind and complete heavy lifting help.</p>
-                    <div class="price">€120 <span>/ hour (including VAT)</span></div>
+                    <h3><span>Driver + Van + 1 Helper</span></h3>
+                    <p>Two movers in total. Best for most apartments.</p>
+                    <div class="price">€135 <span>/ hour (including VAT)</span></div>
                 </div>
                 <ul class="features-list">
-                    <li>Large 15m³ moving van or truck</li>
-                    <li>Professional driver PLUS an extra strong lifter</li>
-                    <li> We handle all heavy furniture, beds & boxes</li>
-                    <li>No extra charge for stairs or multiple floors</li>
+                    <li>Large 15m³ moving van</li>
+                    <li>Driver and helper both carry: 2 movers</li>
+                    <li>We handle all heavy furniture, beds & boxes</li>
+                    <li>No extra charge for stairs, nights or holidays</li>
                 </ul>
-                <button type="button" class="btn btn-primary" onclick="selectPlanAndScroll('helper')">Select Full Moving Help</button>
+                <button type="button" class="btn btn-primary" style="margin-top:auto" onclick="selectPlanAndScroll('helper')">Select 2 Movers</button>
             </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3><span>Driver + Van + 2 Helpers</span></h3>
+                    <p>Three movers in total. Best for larger homes and offices.</p>
+                    <div class="price">€155 <span>/ hour (including VAT)</span></div>
+                </div>
+                <ul class="features-list">
+                    <li>Large 15m³ moving van</li>
+                    <li>Driver and two helpers carry: 3 movers</li>
+                    <li>Fastest choice for stairs and heavy items</li>
+                    <li>No extra charge for stairs, nights or holidays</li>
+                </ul>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('helper2')">Select 3 Movers</button>
+            </div>
+        </section>
+
+        <section class="price-table-wrap">
+            <h3>What you pay in total</h3>
+            <table class="price-table">
+                <thead><tr><th scope="col">Plan</th><th scope="col">Up to 1 h</th><th scope="col">1.5 h</th><th scope="col">2 h</th><th scope="col">2.5 h</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Van + driver who helps</th><td>€100</td><td>€150</td><td>€200</td><td>€250</td></tr>
+                    <tr><th scope="row">2 movers</th><td>€135</td><td>€202.50</td><td>€270</td><td>€337.50</td></tr>
+                    <tr><th scope="row">3 movers</th><td>€155</td><td>€232.50</td><td>€310</td><td>€387.50</td></tr>
+                </tbody>
+            </table>
+            <p>All prices include VAT. No minimum booking hours: the first hour is billed in full, then every 30 minutes.</p>
+            <p style="margin-top:8px">ℹ️ We do not currently have liability or moving insurance. <a href="/terms.html#insurance" style="color:#16A34A;font-weight:600">What this means for you</a></p>
         </section>
 
         <section class="student-banner">
@@ -417,11 +488,15 @@
             <div class="calc-output-grid">
                 <div class="calc-output-box" id="calcBoxVan">
                     <h5>Van + Driver</h5>
-                    <p>€<span id="calcPriceVan">270</span><span> total (including VAT)</span></p>
+                    <p>€<span id="calcPriceVan" style="color:inherit">300</span><span> total (incl. VAT)</span></p>
                 </div>
                 <div class="calc-output-box" id="calcBoxHelper">
-                    <h5>With Extra Helper</h5>
-                    <p>€<span id="calcPriceHelper">360</span><span> total (including VAT)</span></p>
+                    <h5>2 Movers</h5>
+                    <p>€<span id="calcPriceHelper" style="color:inherit">405</span><span> total (incl. VAT)</span></p>
+                </div>
+                <div class="calc-output-box" id="calcBoxHelper2">
+                    <h5>3 Movers</h5>
+                    <p>€<span id="calcPriceHelper2" style="color:inherit">465</span><span> total (incl. VAT)</span></p>
                 </div>
             </div>
         </section>
@@ -435,10 +510,14 @@
         <p class="section-subtitle">Secure your spot in our schedule today. If your moving timeline changes, you can adjust or shift your date later for free</p>
 
         <section class="call-option-block">
-            <h3>Prefer booking over the phone?</h3>
-            <p style="font-size: 14px; color: var(--text-muted);">Get an instant confirmation without typing out forms</p>
+            <h3>The easiest way to book: call or WhatsApp us</h3>
+            <p style="font-size: 14px; color: var(--text-muted);">We pick up the phone at any time of the day, 24/7. In an emergency, we do our best to reach you as soon as possible.</p>
             <a href="tel:+358449318824" class="phone-link">📞 +358 44 931 8824</a>
-            <p style="font-size: 12px; color: var(--primary);">Open 24/7 for local moves across Tampere</p>
+            <div class="contact-buttons">
+                <a href="tel:+358449318824" class="btn btn-primary">Call now</a>
+                <a href="https://wa.me/358449318824?text=Hi%21%20I%20would%20like%20to%20book%20a%20move.%20From%3A%20/%20To%3A%20/%20Date%20and%20time%3A" class="btn btn-primary" target="_blank" rel="noopener">Send a WhatsApp</a>
+            </div>
+            <p style="font-size: 13px; color: var(--text-muted); margin: 14px 0 0;">Prefer a form? Fill in the one below.</p>
         </section>
 
         <section class="booking-section">
@@ -476,13 +555,16 @@
                             <option value="Morning">Morning (08:00 - 12:00)</option>
                             <option value="Afternoon">Afternoon (12:00 - 16:00)</option>
                             <option value="Evening">Evening (16:00 - 20:00)</option>
+                            <option value="Night">Night (20:00 - 08:00)</option>
+                            <option value="Urgent">As soon as possible</option>
                         </select>
                     </div>
                     <div class="form-group">
                         <label for="plan-select">Moving Plan</label>
                         <select id="plan-select" class="form-control" onchange="syncFormToCalculator()" required>
-                            <option value="van">Driver + Van (€90/h)</option>
-                            <option value="helper">Driver + Van + Helper (€120/h)</option>
+                            <option value="van">Driver + Van (€100/h)</option>
+                            <option value="helper">Driver + Van + 1 Helper (€135/h)</option>
+                            <option value="helper2">Driver + Van + 2 Helpers (€155/h)</option>
                         </select>
                     </div>
                 </div>
@@ -496,57 +578,21 @@
                     </select>
                 </div>
 
-                <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Reserve Moving Crew</button>
+                <p class="privacy-notice" style="margin:14px 0">This is a free request, not a binding order. The booking is made only when we confirm it with you. By sending it you confirm that you have read our <a href="/terms.html" style="color:#16A34A">Terms</a> and <a href="/privacy-policy.html" style="color:#16A34A">Privacy Policy</a>. We do not currently have liability or moving insurance. <a href="/terms.html#insurance" style="color:#16A34A;font-weight:600">What this means for you</a></p>
+                <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Send Booking Request</button>
             </form>
         </section>
 
 
 
         <section>
-          <h2 class="reviews-title">Trusted by Customers Across Tampere</h2>
-          <h3 class="section-subtitle" style="font-size:1.8rem;font-weight:700;color:var(--primary);margin:0 auto 20px">5-Star rated moving service in Tampere</h3>
-          <p class="section-subtitle">Google reviews from our customers. TampereMove is run by Tyozy, so some reviews mention the name Tyozy.</p>
+          <h2 class="reviews-title">What Customers Say About Us in Tampere</h2>
+          <h3 class="section-subtitle" style="font-size:1.8rem;font-weight:700;color:var(--primary);margin:0 auto 20px">Google reviews of our moving service in Tampere</h3>
+          <p class="section-subtitle">These reviews come from Google. We do not verify that the reviewers have used our service, and not every review may be shown here. TampereMove is run by Tyozy, so some reviews mention that name.</p>
 
           <div class="sk-ww-google-reviews" data-embed-id="25685224"></div>
 
-          <style>
-
-          .sk_branding,
-          .sk_branding *,
-          a.tutorial_link,
-          .--custom-branding{
-              display:none !important;
-              visibility:hidden !important;
-              opacity:0 !important;
-              height:0 !important;
-              overflow:hidden !important;
-          }
-          </style>
-
-
-          <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
-
-          <script>
-          function removeBranding() {
-              document.querySelectorAll('.sk_branding').forEach(el => el.remove());
-              document.querySelectorAll('.tutorial_link').forEach(el => el.remove());
-              document.querySelectorAll('.--custom-branding').forEach(el => el.remove());
-
-              // Add padding-bottom style
-              document.querySelectorAll('.sk-post__body').forEach(el => {
-                  el.style.paddingBottom = '15px';
-              });
-          }
-
-          window.addEventListener('load', removeBranding);
-
-          const observer = new MutationObserver(removeBranding);
-
-          observer.observe(document.body, {
-              childList: true,
-              subtree: true
-          });
-          </script>
+          
         </section>
 
 
@@ -556,6 +602,10 @@
             <h2 class="section-title">More Help for Your Move</h2>
             <p class="section-subtitle"><a href="/services/" style="color:var(--primary)">See all services</a></p>
             <div class="svc-grid">
+            <a class="prop-item svc" href="/services/emergency-moving.html">
+                <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🚨</div>
+                <div class="prop-text"><h3>Emergency and same-day moving</h3><p>Same day, day or night. Call us.</p></div>
+            </a>
             <a class="prop-item svc" href="/services/student-moving.html">
                 <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🎓</div>
                 <div class="prop-text"><h3>Student moving</h3><p>€10 off with a student card.</p></div>
@@ -576,10 +626,6 @@
                 <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🛣️</div>
                 <div class="prop-text"><h3>Long-distance moving</h3><p>Helsinki, Turku, Jyväskylä and beyond.</p></div>
             </a>
-            <a class="prop-item svc" href="/services/office-moving.html">
-                <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🏢</div>
-                <div class="prop-text"><h3>Office moving</h3><p>Evenings and weekends, no surcharge.</p></div>
-            </a>
             </div>
         </section>
 
@@ -588,6 +634,16 @@
             <p class="section-subtitle">Everything you need to know about our hourly moving service</p>
 
             <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Are my belongings insured during the move?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Not by us. We do not currently have liability insurance or moving insurance. We are still responsible for damage as Finnish law says, and compensation for goods is normally limited to €20 per kilogram. Check whether your own home insurance covers moving, and carry valuable items yourself.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <button class="faq-trigger" onclick="toggleFaq(this)">
                         <span>When exactly does my hourly billing start and stop?</span>
@@ -604,7 +660,7 @@
                         <span class="faq-icon">▼</span>
                     </button>
                     <div class="faq-content">
-                        <p>We have a 1-hour minimum charge. After the first hour, we bill in 30-minute increments. If your move takes 2 hours and 30 minutes, you pay for 2.5 hours.</p>
+                        <p>There is no minimum booking time. The first hour is billed in full, and after that we bill in 30-minute increments. If your move takes 2 hours and 30 minutes, you pay for 2.5 hours.</p>
                     </div>
                 </div>
 
@@ -624,7 +680,7 @@
                         <span class="faq-icon">▼</span>
                     </button>
                     <div class="faq-content">
-                        <p>Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a recycling centre or a storage unit, even during the move itself.</p>
+                        <p>Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a reuse centre or a storage unit, even during the move itself.</p>
                     </div>
                 </div>
             </div>
@@ -661,7 +717,7 @@
             <h4> &copy; 2026 TampereMove is a brand of <a class="footer-copyright-link" href="https://tyozy.com/">Tyozy</a><br> (Business ID 3549202-5)</h4>
             <h4>We provide apartment moves, furniture transport, and moving assistance in Tampere, across Pirkanmaa and surrounding municipalities.</h4>
 
-            <a class="footer-copyright-link" href="privacy-policy.html" data-translate-key="privacy">Privacy Policy</a><br><br>
+            <a class="footer-copyright-link" href="privacy-policy.html" data-translate-key="privacy">Privacy Policy</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/terms.html">Terms and Conditions</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 
@@ -714,27 +770,23 @@
 
             document.getElementById('calcHoursValue').innerText = hours;
 
-            const finalVanPrice = Math.max(0, (hours * 90) - discountAmount);
-            const finalHelperPrice = Math.max(0, (hours * 120) - discountAmount);
+            const finalVanPrice = Math.max(0, (hours * 100) - discountAmount);
+            const finalHelperPrice = Math.max(0, (hours * 135) - discountAmount);
+            const finalHelper2Price = Math.max(0, (hours * 155) - discountAmount);
 
             document.getElementById('calcPriceVan').innerText = finalVanPrice;
             document.getElementById('calcPriceHelper').innerText = finalHelperPrice;
+            document.getElementById('calcPriceHelper2').innerText = finalHelper2Price;
 
             syncFormToCalculator();
         }
 
         function syncFormToCalculator() {
             const currentSelectedPlan = document.getElementById('plan-select').value;
-            const vanBox = document.getElementById('calcBoxVan');
-            const helperBox = document.getElementById('calcBoxHelper');
-
-            if(currentSelectedPlan === 'van') {
-                vanBox.classList.add('highlighted-plan');
-                helperBox.classList.remove('highlighted-plan');
-            } else {
-                helperBox.classList.add('highlighted-plan');
-                vanBox.classList.remove('highlighted-plan');
-            }
+            const boxes = { van: 'calcBoxVan', helper: 'calcBoxHelper', helper2: 'calcBoxHelper2' };
+            Object.keys(boxes).forEach(plan => {
+                document.getElementById(boxes[plan]).classList.toggle('highlighted-plan', plan === currentSelectedPlan);
+            });
         }
 
         function selectPlanAndScroll(planType) {

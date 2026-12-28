@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="fi">
 <head>
-    <script src="/consent.js" defer></script>
+    <script src="../consent.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muuttopalvelu Tampere alk. 90 €/h | Muuttofirma TampereMove</title>
-    <meta name="description" content="Muuttopalvelu Tampereella ja Pirkanmaalla. Muuttoauto ja kuljettaja 90 €/h, muuttomiehen kanssa 120 €/h, sis. ALV. Ei kerros- tai viikonloppulisiä. Varaa muutto netissä tai soita.">
+    <title>Muuttopalvelu Tampere alk. 100 €/h | Muuttofirma TampereMove</title>
+    <meta name="description" content="Muuttopalvelu Tampereella ja Pirkanmaalla. 15 m³:n auto ja kuljettaja 100 €/h, kaksi tekijää 135 €/h, kolme 155 €/h, sis. ALV. Palvelemme 24/7. Varaa netissä tai soita.">
     <link rel="canonical" href="https://tamperemove.fi/fi/">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/">
     <link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/">
     <link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
-    <meta property="og:title" content="Muuttopalvelu Tampere alk. 90 €/h | Muuttofirma TampereMove">
-    <meta property="og:description" content="Muuttopalvelu Tampereella ja Pirkanmaalla. Muuttoauto ja kuljettaja 90 €/h, muuttomiehen kanssa 120 €/h, sis. ALV. Ei kerros- tai viikonloppulisiä. Varaa muutto netissä tai soita.">
+    <meta property="og:title" content="Muuttopalvelu Tampere alk. 100 €/h | Muuttofirma TampereMove">
+    <meta property="og:description" content="Muuttopalvelu Tampereella ja Pirkanmaalla. 15 m³:n auto ja kuljettaja 100 €/h, kaksi tekijää 135 €/h, kolme 155 €/h, sis. ALV. Palvelemme 24/7. Varaa netissä tai soita.">
     <meta property="og:url" content="https://tamperemove.fi/fi/">
     <meta property="og:locale" content="fi_FI">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
@@ -45,17 +45,14 @@
       "image": "https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp",
       "telephone": "+358449318824",
       "email": "tyozyoy@gmail.com",
-      "priceRange": "€90–€120 / h",
+      "priceRange": "€100–€155 / h",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Insinöörinkatu 60 C 240",
+        "postalCode": "33720",
         "addressLocality": "Tampere",
         "addressRegion": "Pirkanmaa",
         "addressCountry": "FI"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 61.4978,
-        "longitude": 23.761
       },
       "areaServed": [
         {
@@ -100,7 +97,7 @@
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": 90,
+            "price": 100,
             "priceCurrency": "EUR",
             "unitCode": "HUR",
             "valueAddedTaxIncluded": true
@@ -110,23 +107,59 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Kuljettaja + auto + muuttomies"
+            "name": "Kuljettaja + auto + 1 muuttomies"
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": 120,
+            "price": 135,
+            "priceCurrency": "EUR",
+            "unitCode": "HUR",
+            "valueAddedTaxIncluded": true
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Kuljettaja + auto + 2 muuttomiestä"
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 155,
             "priceCurrency": "EUR",
             "unitCode": "HUR",
             "valueAddedTaxIncluded": true
           }
         }
-      ]
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://tamperemove.fi/fi/#faq",
       "inLanguage": "fi",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ovatko tavarani vakuutettuja muuton aikana?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eivät meidän puolestamme. Meillä ei tällä hetkellä ole vastuuvakuutusta eikä muuttovakuutusta. Vastaamme silti vahingoista Suomen lain mukaisesti, ja tavaroista maksettava korvaus on yleensä enintään 20 euroa kilolta. Tarkista, kattaako oma kotivakuutuksesi muuton, ja kuljeta arvotavarat itse."
+          }
+        },
         {
           "@type": "Question",
           "name": "Milloin tuntiveloitus alkaa ja päättyy?",
@@ -140,7 +173,7 @@
           "name": "Miten laskutatte, jos muutto kestää esimerkiksi 2 tuntia 30 minuuttia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vähimmäisveloitus on yksi tunti. Ensimmäisen tunnin jälkeen laskutamme 30 minuutin jaksoissa. Jos muutto kestää 2 tuntia 30 minuuttia, maksat 2,5 tunnista."
+            "text": "Vähimmäisvarausaikaa ei ole. Ensimmäinen tunti veloitetaan kokonaan, ja sen jälkeen laskutamme 30 minuutin jaksoissa. Jos muutto kestää 2 tuntia 30 minuuttia, maksat 2,5 tunnista."
           }
         },
         {
@@ -164,7 +197,14 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css">
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('tampereMoveTheme'); } catch (e) {}
+            document.documentElement.setAttribute('data-theme', saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+        })();
+    </script>
+    <link rel="stylesheet" href="../styles.css">
     <style>
     .lang-suggest { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; align-items: center; padding: 10px 24px; font-size: 14px; background: var(--bg-card); border-bottom: 1px solid var(--border); color: var(--text-main); }
     .lang-suggest[hidden] { display: none; }
@@ -197,17 +237,19 @@
         <section class="hero">
             <div class="hero-flex">
                 <div class="hero-text">
-                    <span class="seo-badge">Kiinteä tuntihinta • Tampere ja Pirkanmaa</span>
+                    <span class="seo-badge">Kiinteä tuntihinta • Tampere ja Pirkanmaa • 24/7</span>
 
                     <h1>Muuttopalvelu Tampereella <span>kiinteällä tuntihinnalla</span></h1>
 
-                    <p>Luotettavaa muuttoapua Tampereella ja lähikunnissa alkaen 90 €/h. Ei kerroslisiä, ei viikonloppulisiä, ei yllätyksiä laskussa. Valitse paketti ja varaa muuttopäivä.</p>
+                    <p>Luotettavaa muuttoapua Tampereella ja lähikunnissa alkaen 100 €/h. Ei yö-, pyhä- tai porraslisiä. Valitse paketti ja varaa muuttopäivä.</p>
                     <div class="cta-group">
                         <a href="#book" class="btn btn-primary">Varaa muuttosi nyt</a>
+                        <a href="tel:+358449318824" class="btn btn-secondary">📞 Soita 24/7</a>
+                        <a href="https://wa.me/358449318824?text=Hei%21%20Haluaisin%20varata%20muuton.%20Mist%C3%A4%3A%20/%20Mihin%3A%20/%20P%C3%A4iv%C3%A4%20ja%20aika%3A" class="btn btn-secondary" target="_blank" rel="noopener">💬 WhatsApp</a>
                     </div>
                 </div>
                 <div class="hero-logo-wrapper">
-                    <img src="/assets/tamperemove-logo-560.webp" width="560" height="560" fetchpriority="high"
+                    <img src="../assets/tamperemove-logo-560.webp" width="560" height="560" fetchpriority="high"
                          alt="TampereMove, muuttopalvelu Tampere: logo ja puhelinnumero 044 931 8824"
                          class="hero-brand-logo">
                 </div>
@@ -221,7 +263,7 @@
                 </div>
                 <div class="prop-text">
                     <h4>Ei lisämaksuja</h4>
-                    <p>Portaat, hissittömät talot ja viikonloput eivät nosta hintaa. Tuntihinta pysyy samana.</p>
+                    <p>Yöt, pyhäpäivät, viikonloput ja portaissa kantaminen eivät nosta hintaa. Tuntihinta pysyy samana.</p>
                 </div>
             </div>
             <div class="prop-item">
@@ -239,7 +281,7 @@
                 </div>
                 <div class="prop-text">
                     <h4>Selkeä laskutus</h4>
-                    <p>Vähimmäisveloitus on yksi tunti. Sen jälkeen laskutamme 30 minuutin jaksoissa.</p>
+                    <p>Ei vähimmäisvarausaikaa. Ensimmäinen tunti veloitetaan kokonaan, sen jälkeen 30 minuutin jaksoissa.</p>
                 </div>
             </div>
         </section>
@@ -247,11 +289,12 @@
 
         <section class="trust-proof-section">
             <div class="proof-grid">
-                <div class="proof-image-wrapper">
-                    <img src="/assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
+                <figure class="proof-image-wrapper" style="margin:0">
+                    <img src="../assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
                          alt="TampereMoven muuttoautot toimistorakennuksen edessä Tampereella"
                          class="proof-img" loading="lazy">
-                </div>
+                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Kuvituskuva</figcaption>
+                </figure>
 
                 <div class="proof-text-side">
 
@@ -270,7 +313,7 @@
 
                         <li><span>✔</span> Huonekalujen, elektroniikan ja arvotavaroiden turvallinen kuljetus</li>
 
-                        <li><span>✔</span> Modernit muuttokuorma-autot ja ammattimaiset muuttovälineet</li>
+                        <li><span>✔</span> Isot 15 m³:n autot ja kunnon muuttovälineet</li>
 
                         <li><span>✔</span> Selkeä hinnoittelu ja luotettava paikallinen asiakaspalvelu</li>
                     </ul>
@@ -281,11 +324,12 @@
 
         <section class="trust-proof-section">
             <div class="proof-grid">
-                <div class="proof-image-wrapper">
-                    <img src="/assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
+                <figure class="proof-image-wrapper" style="margin:0">
+                    <img src="../assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
                          alt="TampereMoven muuttoautoja pysäköitynä rakennuksen pihalle Tampereella"
                          class="proof-img" loading="lazy">
-                </div>
+                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Kuvituskuva</figcaption>
+                </figure>
 
                 <div class="proof-text-side">
 
@@ -293,12 +337,12 @@
 
                     <h3>Nopeampi, turvallisempi ja huolettomampi muutto</h3>
 
-                    <p>Hyvä muutto on paljon enemmän kuin tavaroiden kuljettamista paikasta toiseen. Se vaatii huolellista suunnittelua, kokemusta ja oikeat työvälineet, jotta omaisuutesi pysyy turvassa ja muutto sujuu nopeasti. Olitpa muuttamassa asuntoon, omakotitaloon, toimistoon tai yrityksen uusiin tiloihin, TampereMove tarjoaa kokeneet muuttajat, tilavat muuttokuorma-autot ja ammattimaiset muuttovälineet. Käsittelemme huolellisesti huonekalut, kodinkoneet, herkät tavarat, toimistolaitteet ja muut arvokkaat esineet jokaisessa muutossa.</p>
+                    <p>Hyvä muutto on paljon enemmän kuin tavaroiden kuljettamista paikasta toiseen. Se vaatii huolellista suunnittelua, kokemusta ja oikeat työvälineet, jotta omaisuutesi pysyy turvassa ja muutto sujuu nopeasti. Olitpa muuttamassa asuntoon, omakotitaloon, toimistoon tai yrityksen uusiin tiloihin, TampereMove tarjoaa kokeneet muuttajat, tilavat 15 m³:n muuttoautot ja ammattimaiset muuttovälineet. Käsittelemme huolellisesti huonekalut, kodinkoneet, herkät tavarat, toimistolaitteet ja muut arvokkaat esineet jokaisessa muutossa.</p>
 
                     <ul class="proof-bullets">
                         <li><span>✔</span> Koti-, asunto-, toimisto- ja yritysmuutot</li>
 
-                        <li><span>✔</span> Tilavat muuttokuorma-autot nopeisiin ja tehokkaisiin muuttoihin</li>
+                        <li><span>✔</span> Isot 15 m³:n autot nopeisiin ja tehokkaisiin muuttoihin</li>
 
                         <li><span>✔</span> Kokeneet muuttajat turvalliseen huonekalujen käsittelyyn</li>
 
@@ -315,39 +359,66 @@
 
 
 
-        <h2 class="section-title" id="pricing">Muuton hinta: kaksi selkeää pakettia</h2>
+        <h2 class="section-title" id="pricing">Muuton hinta: kolme selkeää pakettia</h2>
         <p class="section-subtitle">Tiedät tuntihinnan ennen kuin varaat.<br>Hinnat sisältävät arvonlisäveron.</p>
 
         <section class="grid">
             <div class="card">
                 <div class="card-header">
                     <h3><span>Kuljettaja + iso pakettiauto</span></h3>
-                    <p>Sopii omatoimiselle muuttajalle, joka pakkaa itse mutta tarvitsee auton ja kuljettajan.</p>
-                    <div class="price">90 € <span>/ tunti (sis. ALV)</span></div>
-                </div>
-                <ul class="features-list">
-                    <li>Siisti ja tilava 10 m³:n muuttoauto</li>
-                    <li>Ammattitaitoinen kuljettaja, joka auttaa lastauksessa</li>
-                    <li>Muuttohuovat, kuormaliinat ja kärryt sisältyvät hintaan</li>
-                    <li>Ei ilta- tai viikonloppulisiä</li>
-                </ul>
-                <button type="button" class="btn btn-secondary" onclick="selectPlanAndScroll('van')">Valitse auto + kuljettaja</button>
-            </div>
-
-            <div class="card" style="border-color: var(--primary);">
-                <div class="card-header">
-                    <h3><span>Kuljettaja + auto + muuttomies</span></h3>
-                    <p>Paras vaihtoehto, kun haluat kantoapua ja huolettoman muuton.</p>
-                    <div class="price">120 € <span>/ tunti (sis. ALV)</span></div>
+                    <p>Sopii pieniin muuttoihin. Kannat yhdessä kuljettajan kanssa.</p>
+                    <div class="price">100 € <span>/ tunti (sis. ALV)</span></div>
                 </div>
                 <ul class="features-list">
                     <li>Iso 15 m³:n muuttoauto</li>
-                    <li>Ammattitaitoinen kuljettaja ja vahva muuttomies</li>
-                    <li>Kannamme raskaat huonekalut, sängyt ja laatikot puolestasi</li>
-                    <li>Ei porras- tai kerroslisiä</li>
+                    <li>Kuljettaja auttaa lastauksessa, kantamisessa ja purkamisessa</li>
+                    <li>Muuttohuovat, kuormaliinat ja kärryt sisältyvät hintaan</li>
+                    <li>Ei yö- tai pyhälisiä</li>
                 </ul>
-                <button type="button" class="btn btn-primary" onclick="selectPlanAndScroll('helper')">Valitse täysi muuttoapu</button>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Valitse auto + kuljettaja</button>
             </div>
+            <div class="card" style="border-color: var(--primary);">
+                <div class="card-header">
+                    <h3><span>Kuljettaja + auto + 1 muuttomies</span></h3>
+                    <p>Yhteensä kaksi tekijää. Sopii useimpiin asuntoihin.</p>
+                    <div class="price">135 € <span>/ tunti (sis. ALV)</span></div>
+                </div>
+                <ul class="features-list">
+                    <li>Iso 15 m³:n muuttoauto</li>
+                    <li>Kuljettaja ja muuttomies kantavat: 2 tekijää</li>
+                    <li>Kannamme raskaat huonekalut, sängyt ja laatikot</li>
+                    <li>Ei porras-, yö- tai pyhälisiä</li>
+                </ul>
+                <button type="button" class="btn btn-primary" style="margin-top:auto" onclick="selectPlanAndScroll('helper')">Valitse 2 tekijää</button>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3><span>Kuljettaja + auto + 2 muuttomiestä</span></h3>
+                    <p>Yhteensä kolme tekijää. Sopii isoihin koteihin ja toimistoihin.</p>
+                    <div class="price">155 € <span>/ tunti (sis. ALV)</span></div>
+                </div>
+                <ul class="features-list">
+                    <li>Iso 15 m³:n muuttoauto</li>
+                    <li>Kuljettaja ja kaksi muuttomiestä kantavat: 3 tekijää</li>
+                    <li>Nopein valinta portaisiin ja raskaisiin tavaroihin</li>
+                    <li>Ei porras-, yö- tai pyhälisiä</li>
+                </ul>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('helper2')">Valitse 3 tekijää</button>
+            </div>
+        </section>
+
+        <section class="price-table-wrap">
+            <h3>Näin paljon maksat yhteensä</h3>
+            <table class="price-table">
+                <thead><tr><th scope="col">Paketti</th><th scope="col">Enintään 1 h</th><th scope="col">1,5 h</th><th scope="col">2 h</th><th scope="col">2,5 h</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Auto + kuljettaja, joka auttaa</th><td>100 €</td><td>150 €</td><td>200 €</td><td>250 €</td></tr>
+                    <tr><th scope="row">2 tekijää</th><td>135 €</td><td>202,50 €</td><td>270 €</td><td>337,50 €</td></tr>
+                    <tr><th scope="row">3 tekijää</th><td>155 €</td><td>232,50 €</td><td>310 €</td><td>387,50 €</td></tr>
+                </tbody>
+            </table>
+            <p>Hinnat sisältävät arvonlisäveron. Ei vähimmäisvarausaikaa: ensimmäinen tunti veloitetaan kokonaan, sen jälkeen 30 minuutin välein.</p>
+            <p style="margin-top:8px">ℹ️ Meillä ei tällä hetkellä ole vastuu- eikä muuttovakuutusta. <a href="/fi/ehdot.html#vakuutus" style="color:#16A34A;font-weight:600">Mitä se tarkoittaa sinulle</a></p>
         </section>
 
         <section class="student-banner">
@@ -366,11 +437,15 @@
             <div class="calc-output-grid">
                 <div class="calc-output-box" id="calcBoxVan">
                     <h5>Auto + kuljettaja</h5>
-                    <p><span id="calcPriceVan" style="color:inherit">270</span> €<span> yhteensä (sis. ALV)</span></p>
+                    <p><span id="calcPriceVan" style="color:inherit">300</span> €<span> sis. ALV</span></p>
                 </div>
                 <div class="calc-output-box" id="calcBoxHelper">
-                    <h5>Muuttomiehen kanssa</h5>
-                    <p><span id="calcPriceHelper" style="color:inherit">360</span> €<span> yhteensä (sis. ALV)</span></p>
+                    <h5>2 tekijää</h5>
+                    <p><span id="calcPriceHelper" style="color:inherit">405</span> €<span> sis. ALV</span></p>
+                </div>
+                <div class="calc-output-box" id="calcBoxHelper2">
+                    <h5>3 tekijää</h5>
+                    <p><span id="calcPriceHelper2" style="color:inherit">465</span> €<span> sis. ALV</span></p>
                 </div>
             </div>
         </section>
@@ -384,10 +459,14 @@
         <p class="section-subtitle">Valitse alustava päivä jo tänään. Jos suunnitelmat muuttuvat, voit siirtää muuttopäivää maksutta.</p>
 
         <section class="call-option-block">
-            <h3>Varaatko mieluummin puhelimitse?</h3>
-            <p style="font-size: 14px; color: var(--text-muted);">Saat vahvistuksen heti ilman lomakkeen täyttämistä</p>
+            <h3>Helpoin tapa varata: soita tai lähetä WhatsApp-viesti</h3>
+            <p style="font-size: 14px; color: var(--text-muted);">Vastaamme puhelimeen mihin aikaan tahansa, 24/7. Hätätilanteessa teemme parhaamme, jotta pääsemme luoksesi mahdollisimman pian.</p>
             <a href="tel:+358449318824" class="phone-link">📞 +358 44 931 8824</a>
-            <p style="font-size: 12px; color: var(--primary);">Palvelemme 24/7 Tampereen alueella</p>
+            <div class="contact-buttons">
+                <a href="tel:+358449318824" class="btn btn-primary">Soita nyt</a>
+                <a href="https://wa.me/358449318824?text=Hei%21%20Haluaisin%20varata%20muuton.%20Mist%C3%A4%3A%20/%20Mihin%3A%20/%20P%C3%A4iv%C3%A4%20ja%20aika%3A" class="btn btn-primary" target="_blank" rel="noopener">Lähetä WhatsApp</a>
+            </div>
+            <p style="font-size: 13px; color: var(--text-muted); margin: 14px 0 0;">Haluatko mieluummin täyttää lomakkeen? Se löytyy alta.</p>
         </section>
 
         <section class="booking-section">
@@ -425,13 +504,16 @@
                             <option value="Morning">Aamu (08:00 - 12:00)</option>
                             <option value="Afternoon">Iltapäivä (12:00 - 16:00)</option>
                             <option value="Evening">Ilta (16:00 - 20:00)</option>
+                            <option value="Night">Yö (20:00 - 08:00)</option>
+                            <option value="Urgent">Mahdollisimman pian</option>
                         </select>
                     </div>
                     <div class="form-group">
                         <label for="plan-select">Muuttopaketti</label>
                         <select id="plan-select" class="form-control" onchange="syncFormToCalculator()" required>
-                            <option value="van">Kuljettaja + auto (90 €/h)</option>
-                            <option value="helper">Kuljettaja + auto + muuttomies (120 €/h)</option>
+                            <option value="van">Kuljettaja + auto (100 €/h)</option>
+                            <option value="helper">Kuljettaja + auto + 1 muuttomies (135 €/h)</option>
+                            <option value="helper2">Kuljettaja + auto + 2 muuttomiestä (155 €/h)</option>
                         </select>
                     </div>
                 </div>
@@ -445,57 +527,21 @@
                     </select>
                 </div>
 
-                <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Varaa muutto</button>
+                <p class="privacy-notice" style="margin:14px 0">Tämä on maksuton pyyntö, ei sitova tilaus. Varaus syntyy vasta, kun vahvistamme sen kanssasi. Lähettämällä vahvistat lukeneesi <a href="/fi/ehdot.html" style="color:#16A34A">sopimusehdot</a> ja <a href="/fi/tietosuoja.html" style="color:#16A34A">tietosuojaselosteen</a>. Meillä ei tällä hetkellä ole vastuu- eikä muuttovakuutusta. <a href="/fi/ehdot.html#vakuutus" style="color:#16A34A;font-weight:600">Mitä se tarkoittaa sinulle</a></p>
+                <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Lähetä varauspyyntö</button>
             </form>
         </section>
 
 
 
         <section>
-          <h2 class="reviews-title">Asiakkaiden luottama muuttopalvelu Tampereella</h2>
-          <h3 class="section-subtitle" style="font-size:1.8rem;font-weight:700;color:var(--primary);margin:0 auto 20px">Asiakkaidemme Google-arvostelut</h3>
-          <p class="section-subtitle">TampereMove on Tyozyn muuttopalvelu, joten osassa arvosteluista mainitaan nimi Tyozy.</p>
+          <h2 class="reviews-title">Mitä asiakkaat sanovat meistä Tampereella</h2>
+          <h3 class="section-subtitle" style="font-size:1.8rem;font-weight:700;color:var(--primary);margin:0 auto 20px">Muuttopalvelumme Google-arvostelut</h3>
+          <p class="section-subtitle">Arvostelut tulevat Googlesta. Emme varmista, että arvostelijat ovat käyttäneet palveluamme, eikä näkyvillä välttämättä ole kaikkia arvosteluja. TampereMove on Tyozyn muuttopalvelu, joten osassa niistä mainitaan nimi Tyozy.</p>
 
           <div class="sk-ww-google-reviews" data-embed-id="25685224"></div>
 
-          <style>
-
-          .sk_branding,
-          .sk_branding *,
-          a.tutorial_link,
-          .--custom-branding{
-              display:none !important;
-              visibility:hidden !important;
-              opacity:0 !important;
-              height:0 !important;
-              overflow:hidden !important;
-          }
-          </style>
-
-
-          <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
-
-          <script>
-          function removeBranding() {
-              document.querySelectorAll('.sk_branding').forEach(el => el.remove());
-              document.querySelectorAll('.tutorial_link').forEach(el => el.remove());
-              document.querySelectorAll('.--custom-branding').forEach(el => el.remove());
-
-              // Add padding-bottom style
-              document.querySelectorAll('.sk-post__body').forEach(el => {
-                  el.style.paddingBottom = '15px';
-              });
-          }
-
-          window.addEventListener('load', removeBranding);
-
-          const observer = new MutationObserver(removeBranding);
-
-          observer.observe(document.body, {
-              childList: true,
-              subtree: true
-          });
-          </script>
+          
         </section>
 
 
@@ -505,6 +551,10 @@
             <h2 class="section-title">Lisää apua muuttoon</h2>
             <p class="section-subtitle"><a href="/fi/palvelut/" style="color:var(--primary)">Katso kaikki palvelut</a></p>
             <div class="svc-grid">
+            <a class="prop-item svc" href="/fi/palvelut/pikamuutto.html">
+                <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🚨</div>
+                <div class="prop-text"><h3>Pikamuutto ja hätämuutto</h3><p>Samana päivänä, yölläkin. Soita.</p></div>
+            </a>
             <a class="prop-item svc" href="/fi/palvelut/opiskelijamuutto.html">
                 <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🎓</div>
                 <div class="prop-text"><h3>Opiskelijamuutto</h3><p>10 euron alennus opiskelijakortilla.</p></div>
@@ -525,10 +575,6 @@
                 <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🛣️</div>
                 <div class="prop-text"><h3>Kaukomuutto</h3><p>Helsinki, Turku, Jyväskylä ja muu Suomi.</p></div>
             </a>
-            <a class="prop-item svc" href="/fi/palvelut/toimistomuutto.html">
-                <div class="prop-icon-wrapper" aria-hidden="true" style="font-size:22px">🏢</div>
-                <div class="prop-text"><h3>Toimistomuutto</h3><p>Illat ja viikonloput ilman lisämaksua.</p></div>
-            </a>
             </div>
         </section>
 
@@ -537,6 +583,16 @@
             <p class="section-subtitle">Vastaukset yleisimpiin kysymyksiin hinnasta ja muuttopäivästä</p>
 
             <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Ovatko tavarani vakuutettuja muuton aikana?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Eivät meidän puolestamme. Meillä ei tällä hetkellä ole vastuuvakuutusta eikä muuttovakuutusta. Vastaamme silti vahingoista Suomen lain mukaisesti, ja tavaroista maksettava korvaus on yleensä enintään 20 euroa kilolta. Tarkista, kattaako oma kotivakuutuksesi muuton, ja kuljeta arvotavarat itse.</p>
+                    </div>
+                </div>
+
                 <div class="faq-item">
                     <button class="faq-trigger" onclick="toggleFaq(this)">
                         <span>Milloin tuntiveloitus alkaa ja päättyy?</span>
@@ -553,7 +609,7 @@
                         <span class="faq-icon">▼</span>
                     </button>
                     <div class="faq-content">
-                        <p>Vähimmäisveloitus on yksi tunti. Ensimmäisen tunnin jälkeen laskutamme 30 minuutin jaksoissa. Jos muutto kestää 2 tuntia 30 minuuttia, maksat 2,5 tunnista.</p>
+                        <p>Vähimmäisvarausaikaa ei ole. Ensimmäinen tunti veloitetaan kokonaan, ja sen jälkeen laskutamme 30 minuutin jaksoissa. Jos muutto kestää 2 tuntia 30 minuuttia, maksat 2,5 tunnista.</p>
                     </div>
                 </div>
 
@@ -610,7 +666,7 @@
             <h4> &copy; 2026 TampereMove on <a class="footer-copyright-link" href="https://tyozy.com/">Tyozyn</a> muuttopalvelu<br> (Y-tunnus 3549202-5)</h4>
             <h4>Asuntomuutot, huonekalukuljetukset ja muuttoapu Tampereella, Pirkanmaalla ja lähikunnissa.</h4>
 
-            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a><br><br>
+            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/ehdot.html">Sopimusehdot</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 
@@ -659,27 +715,23 @@
 
             document.getElementById('calcHoursValue').innerText = hours;
 
-            const finalVanPrice = Math.max(0, (hours * 90) - discountAmount);
-            const finalHelperPrice = Math.max(0, (hours * 120) - discountAmount);
+            const finalVanPrice = Math.max(0, (hours * 100) - discountAmount);
+            const finalHelperPrice = Math.max(0, (hours * 135) - discountAmount);
+            const finalHelper2Price = Math.max(0, (hours * 155) - discountAmount);
 
             document.getElementById('calcPriceVan').innerText = finalVanPrice;
             document.getElementById('calcPriceHelper').innerText = finalHelperPrice;
+            document.getElementById('calcPriceHelper2').innerText = finalHelper2Price;
 
             syncFormToCalculator();
         }
 
         function syncFormToCalculator() {
             const currentSelectedPlan = document.getElementById('plan-select').value;
-            const vanBox = document.getElementById('calcBoxVan');
-            const helperBox = document.getElementById('calcBoxHelper');
-
-            if(currentSelectedPlan === 'van') {
-                vanBox.classList.add('highlighted-plan');
-                helperBox.classList.remove('highlighted-plan');
-            } else {
-                helperBox.classList.add('highlighted-plan');
-                vanBox.classList.remove('highlighted-plan');
-            }
+            const boxes = { van: 'calcBoxVan', helper: 'calcBoxHelper', helper2: 'calcBoxHelper2' };
+            Object.keys(boxes).forEach(plan => {
+                document.getElementById(boxes[plan]).classList.toggle('highlighted-plan', plan === currentSelectedPlan);
+            });
         }
 
         function selectPlanAndScroll(planType) {

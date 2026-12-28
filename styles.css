@@ -1059,3 +1059,24 @@ a.svc .prop-text p { max-width: none; margin: 0; }
 .chips a { border: 1px solid var(--border); background: var(--bg-card); color: var(--text-main); padding: 9px 14px; border-radius: 20px; text-decoration: none; font-size: 14px; }
 .chips a:hover { border-color: var(--primary); }
 @media (max-width: 700px) { .page .split { grid-template-columns: 1fr; } }
+.calc-output-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 600px) { .calc-output-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .page th, .page td { padding: 9px 7px; font-size: 13.5px; overflow-wrap: anywhere; hyphens: auto; } }
+.price-table-wrap { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 32px; box-shadow: var(--shadow-sm); }
+.price-table-wrap h3 { margin: 0 0 14px; font-size: 20px; font-weight: 800; text-align: center; }
+.price-table-wrap p { margin: 14px 0 0; font-size: 14px; color: var(--text-muted); text-align: center; }
+.price-table { width: 100%; border-collapse: collapse; }
+.price-table th, .price-table td { padding: 13px 10px; border-bottom: 1px solid var(--border); text-align: right; color: var(--text-main); font-variant-numeric: tabular-nums; }
+.price-table th:first-child { text-align: left; }
+.price-table thead th { font-size: 13px; color: var(--text-muted); }
+.price-table td { font-weight: 700; }
+.price-table tbody td:nth-child(2) { color: #16A34A; }
+.contact-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+.contact-buttons .btn { width: auto; flex: 1 1 180px; max-width: 260px; }
+@media (max-width: 600px) { .price-table-wrap { padding: 16px 12px; } .price-table th, .price-table td { padding: 11px 4px; font-size: 13px; } }
+.cta-group { margin-top: 40px; }
+.cta-group .btn-primary, .contact-buttons .btn-primary { margin-top: 0; }
+.price-table td { white-space: nowrap; }
+.call-option-block .phone-link { white-space: nowrap; font-size: clamp(21px, 6vw, 28px); }
+@media (max-width: 600px) { .price-table th, .price-table td { padding: 11px 3px; font-size: 12.5px; } .contact-buttons { flex-direction: column; align-items: center; } .contact-buttons .btn { flex: none; width: 100%; max-width: none; } }
+.no-list li::before { content: "✕"; color: #DC2626; font-weight: 800; }

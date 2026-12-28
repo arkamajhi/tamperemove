@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Van Size Calculator: Will Your Move Fit? | TampereMove</title>
-    <meta name="description" content="Tap your furniture into the van and see whether you need 10 m³, 15 m³ or two loads. Free moving volume calculator.">
+    <meta name="description" content="Tap your furniture into the van and see whether it fits our 15 m³ van or needs two loads. Free moving volume calculator.">
     <link rel="canonical" href="https://tamperemove.fi/guides/van-size-calculator.html">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/van-size-calculator.html">
     <link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/pakulaskuri.html">
@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
     <meta property="og:title" content="Van Size Calculator: Will Your Move Fit? | TampereMove">
-    <meta property="og:description" content="Tap your furniture into the van and see whether you need 10 m³, 15 m³ or two loads. Free moving volume calculator.">
+    <meta property="og:description" content="Tap your furniture into the van and see whether it fits our 15 m³ van or needs two loads. Free moving volume calculator.">
     <meta property="og:url" content="https://tamperemove.fi/guides/van-size-calculator.html">
     <meta property="og:locale" content="en_GB">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
@@ -52,7 +52,7 @@
  ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="../styles.css">
     <script>
         (function () {
             var saved = null;
@@ -60,7 +60,7 @@
             document.documentElement.setAttribute('data-theme', saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
         })();
     </script>
-    <script src="/consent.js" defer></script>
+    <script src="../consent.js" defer></script>
 </head>
 <body class="page">
     <header>
@@ -82,17 +82,18 @@
 <div id="items" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px"></div>
 <p style="margin-top:14px"><button type="button" class="btn btn-secondary" id="reset" style="width:auto">Empty the van</button></p>
         <a href="/#bookingForm" class="btn-primary">Book your move</a>
-<h2>How to read the result</h2><p>No van can be packed to the last centimetre, so the calculator leaves about 15 % of the space free. Long sofas, tall cabinets and fragile items need more air around them. If you land close to the limit, choose the bigger van.</p>
+        <p class="quick-contact" style="text-align:center;margin-top:14px">Easiest: <a href="tel:+358449318824" style="color:#16A34A;font-weight:700">call +358 44 931 8824</a> or <a href="https://wa.me/358449318824?text=Hi%21%20I%20would%20like%20to%20book%20a%20move.%20From%3A%20/%20To%3A%20/%20Date%20and%20time%3A" target="_blank" rel="noopener" style="color:#16A34A;font-weight:700">WhatsApp us</a>. We answer 24/7.<br><span style="font-size:13px">We do not currently have liability or moving insurance. <a href="/terms.html#insurance" style="color:#16A34A;font-weight:600">What this means for you</a></span></p>
+<h2>How to read the result</h2><p>No van can be packed to the last centimetre, so the calculator leaves about 15 % of the space free. Long sofas, tall cabinets and fragile items need more air around them. If you land close to the limit, call us and we will check it with you.</p>
 <script>
 (function(){
- var I=[["📦", "Moving box", 0.07], ["🛏️", "Single bed", 0.9], ["🛏️", "Double bed", 1.6], ["🛋️", "2-seat sofa", 1.5], ["🛋️", "3-seat sofa", 2.1], ["💺", "Armchair", 0.8], ["🚪", "Wardrobe", 1.4], ["📚", "Bookshelf", 0.6], ["🖥️", "Desk", 0.6], ["🍽️", "Dining table", 0.8], ["🪑", "Chair", 0.2], ["🧺", "Washing machine", 0.4], ["🧊", "Fridge", 0.8], ["📺", "TV", 0.2], ["🚲", "Bicycle", 0.6], ["🪴", "Large plant", 0.2]],L={"empty": "Add your things and watch the van fill up.", "small": "This should fit in the 10 m³ van.", "big": "Go for the 15 m³ van, which comes with a helper.", "two": "This looks like two loads. Call us and we will plan it."},n=I.map(function(){return 0}),C=['#22C55E','#3B82F6','#D9A066','#F59E0B','#8B5CF6','#EC4899','#14B8A6','#94A3B8'];
+ var I=[["📦", "Moving box", 0.07], ["🛏️", "Single bed", 0.9], ["🛏️", "Double bed", 1.6], ["🛋️", "2-seat sofa", 1.5], ["🛋️", "3-seat sofa", 2.1], ["💺", "Armchair", 0.8], ["🚪", "Wardrobe", 1.4], ["📚", "Bookshelf", 0.6], ["🖥️", "Desk", 0.6], ["🍽️", "Dining table", 0.8], ["🪑", "Chair", 0.2], ["🧺", "Washing machine", 0.4], ["🧊", "Fridge", 0.8], ["📺", "TV", 0.2], ["🚲", "Bicycle", 0.6], ["🪴", "Large plant", 0.2]],L={"empty": "Add your things and watch the van fill up.", "small": "Fits easily in our 15 m³ van.", "big": "Fits in our 15 m³ van. For this much, two or three movers make it quicker.", "two": "This looks like two loads. Call us and we will plan it."},n=I.map(function(){return 0}),C=['#22C55E','#3B82F6','#D9A066','#F59E0B','#8B5CF6','#EC4899','#14B8A6','#94A3B8'];
  var box=document.getElementById('items');
  I.forEach(function(it,i){var d=document.createElement('div');d.style.cssText='display:flex;align-items:center;gap:8px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;color:var(--text-main)';
   d.innerHTML='<span style="flex:1">'+it[0]+' '+it[1]+'</span><button type="button" class="utility-btn" aria-label="− '+it[1]+'">−</button><b style="min-width:22px;text-align:center">0</b><button type="button" class="utility-btn" aria-label="+ '+it[1]+'">+</button>';
   var b=d.querySelectorAll('button');b[0].onclick=function(){n[i]=Math.max(0,n[i]-1);draw()};b[1].onclick=function(){n[i]=Math.min(99,n[i]+1);draw()};box.appendChild(d)});
  function draw(){var v=0;I.forEach(function(it,i){v+=n[i]*it[2];box.children[i].querySelector('b').textContent=n[i]});
   document.getElementById('vol').textContent=v.toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
-  document.getElementById('msg').textContent=v===0?L.empty:v<=8.5?L.small:v<=12.75?L.big:L.two;
+  document.getElementById('msg').textContent=v===0?L.empty:v<=7?L.small:v<=12.75?L.big:L.two;
   var x=16,s='',full=348;I.forEach(function(it,i){for(var k=0;k<n[i];k++){var w=it[2]/15*full;if(x+w>364)w=364-x;if(w<=0)return;s+='<rect x="'+x+'" y="27" width="'+Math.max(1,w-1.5)+'" height="121" rx="2" fill="'+C[i%C.length]+'"/>';if(w>20)s+='<text x="'+(x+w/2)+'" y="95" font-size="18" text-anchor="middle">'+it[0]+'</text>';x+=w}});
   document.getElementById('load').innerHTML=s}
  document.getElementById('reset').onclick=function(){n=n.map(function(){return 0});draw()};draw();
@@ -129,7 +130,7 @@
             <h4> &copy; 2026 TampereMove is a brand of <a class="footer-copyright-link" href="https://tyozy.com/">Tyozy</a><br> (Business ID 3549202-5)</h4>
             <h4>We provide apartment moves, furniture transport, and moving assistance in Tampere, across Pirkanmaa and surrounding municipalities.</h4>
 
-            <a class="footer-copyright-link" href="/privacy-policy.html" data-translate-key="privacy">Privacy Policy</a><br><br>
+            <a class="footer-copyright-link" href="/privacy-policy.html" data-translate-key="privacy">Privacy Policy</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/terms.html">Terms and Conditions</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 

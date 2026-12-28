@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="fi">
 <head>
-    <script src="/consent.js" defer></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tietosuojaseloste | TampereMove</title>
-    <meta name="description" content="Näin TampereMove ja Tyozy käsittelevät henkilötietoja muutto- ja siivouspalveluissa.">
+    <meta name="description" content="Miten TampereMove (Tyozy) käsittelee henkilötietoja: tarkoitukset, oikeusperusteet, säilytysajat, vastaanottajat ja oikeutesi.">
     <link rel="canonical" href="https://tamperemove.fi/fi/tietosuoja.html">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/privacy-policy.html">
     <link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/tietosuoja.html">
@@ -13,45 +12,35 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
     <meta property="og:title" content="Tietosuojaseloste | TampereMove">
-    <meta property="og:description" content="Näin TampereMove ja Tyozy käsittelevät henkilötietoja muutto- ja siivouspalveluissa.">
+    <meta property="og:description" content="Miten TampereMove (Tyozy) käsittelee henkilötietoja: tarkoitukset, oikeusperusteet, säilytysajat, vastaanottajat ja oikeutesi.">
     <meta property="og:url" content="https://tamperemove.fi/fi/tietosuoja.html">
     <meta property="og:locale" content="fi_FI">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Muuttopalvelu Tampere",
-      "item": "https://tamperemove.fi/fi/"
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Muuttopalvelu Tampere",
+     "item": "https://tamperemove.fi/fi/"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Tietosuojaseloste",
-      "item": "https://tamperemove.fi/fi/tietosuoja.html"
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tietosuojaseloste",
+     "item": "https://tamperemove.fi/fi/tietosuoja.html"
     }
-  ]
+   ]
+  }
+ ]
 }
     </script>
-    <link rel="stylesheet" href="/styles.css">
-    <style>
-    main.container { max-width: 850px; padding-top: 40px; padding-bottom: 40px; }
-    main h2 { font-size: 1.6rem; margin: 40px 0 16px; color: var(--primary); }
-    main p, main li { color: var(--text-muted); }
-    main strong, main .housing-link { color: var(--text-main); }
-    .grid-item { background: var(--input-bg); border: 1px solid var(--border); }
-    .btn-primary { width: 100%; }
-    .service-list li { color: var(--text-muted); }
-    .crumbs { font-size: 14px; margin-bottom: 18px; }
-    .crumbs a { color: var(--primary); }
-    .hero-banner { width: 100%; height: auto; border-radius: 12px; margin-bottom: 30px; border: 1px solid var(--border); display: block; }
-    a.utility-btn { text-decoration: none; }
-    @media (max-width: 600px) { .housing-grid { grid-template-columns: 1fr; } }
-    </style>
+    <link rel="stylesheet" href="../styles.css">
     <script>
         (function () {
             var saved = null;
@@ -59,8 +48,9 @@
             document.documentElement.setAttribute('data-theme', saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
         })();
     </script>
+    <script src="../consent.js" defer></script>
 </head>
-<body>
+<body class="page">
     <header>
         <div class="container nav-container">
             <a href="/fi/" class="logo">Tampere<span>Move</span></a>
@@ -73,17 +63,13 @@
 
     <main class="container">
         <p class="crumbs"><a href="/fi/">Muuttopalvelu Tampere</a> › Tietosuojaseloste</p>
-        <h1>Tietosuojaseloste</h1>
-        <p>Viimeksi päivitetty: 28.12.2026</p>
-        <p>Tyozy käsittelee henkilötietoja EU:n yleisen tietosuoja-asetuksen (GDPR) mukaisesti.</p>
-        <p>Voimme kerätä puhelinnumeron, palvelukohteen osoitteen sekä muutto- tai siivouspalveluun liittyviä tietoja.</p>
-        <p>Tietoja käytetään tarjousten laatimiseen, palveluiden järjestämiseen, asiakasviestintään sekä lakisääteisten velvoitteiden täyttämiseen.</p>
-        <p>Emme myy henkilötietoja kolmansille osapuolille.</p>
-        <p>Voit pyytää omien tietojesi tarkastamista, korjaamista tai poistamista ottamalla meihin yhteyttä.</p>
-            <h2 style="font-size:1.3rem;margin:24px 0 10px">Evästeet ja ulkoiset palvelut</h2>
-            <p>Käytämme suostumuksellasi Google Analyticsia ja Microsoft Claritya sivuston käytön seurantaan. Niitä ei ladata, jos hylkäät ne. Voit muuttaa valintaasi milloin tahansa sivujen kohdasta "Evästeasetukset".</p>
-            <p>Varauslomakkeen tiedot välitetään meille Googlen palvelujen kautta. Etusivun kartta ladataan Googlelta vasta, kun avaat sen tai hyväksyt evästeet. Asiakasarvostelut näytetään SociableKIT-palvelun avulla. Kieli, teema, evästevalinta ja muuttolista tallentuvat omaan selaimeesi.</p>
-        <section class="expert-box"><p style="margin:0"><strong>Yhteystiedot</strong><br>Tyozy<br>Sähköposti: <a href="mailto:tyozyoy@gmail.com" style="color:var(--primary)">tyozyoy@gmail.com</a><br>Puhelin: <a href="tel:+358449318824" style="color:var(--primary)">+358 44 931 8824</a></p></section>
+<h1>Tietosuojaseloste</h1><p>Päivitetty 28.12.2026. Tässä kerromme, miten käsittelemme henkilötietoja EU:n yleisen tietosuoja-asetuksen (GDPR) mukaisesti.</p>
+<h2>Rekisterinpitäjä</h2><p><strong>Tyozy</strong> (yksityinen elinkeinonharjoittaja, markkinointinimi TampereMove)<br>Y-tunnus 3549202-5<br>Insinöörinkatu 60 C 240, 33720 Tampere<br>Puhelin ja WhatsApp: <a href="tel:+358449318824">+358 44 931 8824</a><br>Sähköposti: <a href="mailto:tyozyoy@gmail.com">tyozyoy@gmail.com</a></p><h2>Mitä tietoja keräämme ja miksi</h2><div style="overflow-x:auto"><table style="min-width:640px"><tr><th>Mitä tietoja</th><th>Miksi</th><th>Oikeusperuste</th><th>Kuinka kauan</th></tr><tr><td>Puhelinnumero, lähtö- ja kohdeosoite, toivottu päivä ja aika, paketti sekä tieto siitä, oletko opiskelija</td><td>Pyyntöösi vastaaminen ja palvelun toteuttaminen</td><td>Sopimus tai pyynnöstäsi tehdyt toimet ennen sopimusta (GDPR 6(1)(b))</td><td>Pyynnöt, jotka eivät johda varaukseen: 6 kuukautta. Varaukset: 3 vuotta palvelusta</td></tr><tr><td>Puhelut, WhatsApp-viestit ja sähköpostit, myös nimesi ja lähettämäsi kuvat</td><td>Asiakaspalvelu, tarjoukset ja varauksen tiedot</td><td>Sopimus (6(1)(b))</td><td>Kuten yllä</td></tr><tr><td>Kuitit, laskut ja maksutiedot</td><td>Kirjanpito ja verotus</td><td>Lakisääteinen velvoite (6(1)(c))</td><td>6 vuotta sen kalenterivuoden lopusta, jona tilikausi päättyi</td></tr><tr><td>Vahinkoilmoitukset ja niihin liittyvät kuvat</td><td>Vaatimusten käsittely ja oikeudellisten etujen puolustaminen</td><td>Oikeutettu etu (6(1)(f))</td><td>Kunnes asia on ratkaistu ja kanneaika on päättynyt</td></tr><tr><td>Sivuston käyttö: sivut, laite, likimääräinen sijainti, evästetunnisteet</td><td>Sivuston käytön ymmärtäminen</td><td>Suostumuksesi (6(1)(a))</td><td>Google Analyticsin ja Microsoft Clarityn asetusten mukaan enintään 14 kuukautta tai kunnes peruutat suostumuksesi</td></tr></table></div><p>Saamme tiedot sinulta. Emme voi järjestää muuttoa ilman puhelinnumeroa ja osoitteita. Emme tee automaattisia päätöksiä emmekä myy tietojasi tai käytä niitä markkinointiin ilman lupaasi.</p>
+<h2>Kenelle tietoja luovutetaan</h2><ul class="service-list"><li><strong>Google:</strong> varauslomake ja sähköposti (Google Apps Script, Gmail) sekä suostumuksellasi Analytics ja Maps</li><li><strong>Microsoft:</strong> Clarity-kävijämittaus suostumuksellasi</li><li><strong>WhatsApp (Meta):</strong> jos otat meihin yhteyttä sen kautta</li><li><strong>SociableKIT:</strong> näyttää Google-arvostelut, kun sallit sen</li><li><strong>GitHub:</strong> ylläpitää verkkosivustoa ja käsittelee teknisiä tietoja, kuten IP-osoitteita</li><li>Muuttajamme, kirjanpitäjä ja viranomaiset, kun se on tarpeen tai laki sitä edellyttää</li></ul>
+<h2>Siirrot EU:n ulkopuolelle</h2><p>Osa näistä yrityksistä käsittelee tietoja EU- ja ETA-alueen ulkopuolella, esimerkiksi Yhdysvalloissa. Siirrot perustuvat Euroopan komission päätöksiin riittävästä tietosuojan tasosta, kuten EU–US Data Privacy Framework -järjestelyyn, tai vakiosopimuslausekkeisiin.</p>
+<h2>Evästeet ja selaimen tallennus</h2><p>Kävijämittaus, kartta ja arvostelut ladataan vain, jos hyväksyt ne tai avaat ne itse. Voit muuttaa valintaasi milloin tahansa jokaisen sivun alareunan kohdasta "Evästeasetukset". Kieli, teema, evästevalinta ja muuttolista tallentuvat vain omaan selaimeesi, ja niitä tarvitaan käyttämiisi toimintoihin.</p>
+<h2>Oikeutesi</h2><ul class="service-list"><li>Nähdä, mitä tietoja meillä on sinusta, ja saada niistä kopio</li><li>Pyytää virheellisten tietojen korjaamista ja tarpeettomien poistamista</li><li>Rajoittaa tietojen käsittelyä tai vastustaa sitä</li><li>Siirtää antamasi tiedot toiseen palveluun</li><li>Peruuttaa suostumuksesi milloin tahansa ilman, että se vaikuttaa aiempaan käsittelyyn</li></ul><p>Lähetä pyyntö osoitteeseen <a href="mailto:tyozyoy@gmail.com">tyozyoy@gmail.com</a>. Vastaamme kuukauden kuluessa. Voit myös tehdä valituksen tietosuojavaltuutetulle: <a href="https://tietosuoja.fi/">tietosuoja.fi</a>.</p>
+<h2>Tietoturva</h2><p>Tietoihin pääsevät vain ne, jotka tarvitsevat niitä työssään, ja tilit on suojattu salasanoilla.</p>
     </main>
 
     <footer>
@@ -115,7 +101,7 @@
             <h4> &copy; 2026 TampereMove on <a class="footer-copyright-link" href="https://tyozy.com/">Tyozyn</a> muuttopalvelu<br> (Y-tunnus 3549202-5)</h4>
             <h4>Asuntomuutot, huonekalukuljetukset ja muuttoapu Tampereella, Pirkanmaalla ja lähikunnissa.</h4>
 
-            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a><br><br>
+            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/ehdot.html">Sopimusehdot</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 

@@ -3,16 +3,16 @@
   var KEY = 'tampereMoveConsent', fi = document.documentElement.lang === 'fi';
   var T = fi ? {
     label: 'Evästevalinta', title: 'Yksi pieni laatikko ennen muuttoa', 
-    text: 'Haluaisimme lastata kyytiin kävijämittauksen evästeet (Google Analytics ja Microsoft Clarity). Niiden avulla näemme, mitkä sivut auttavat muuttajia. Mitään ei lastata ilman lupaasi.',
+    text: 'Haluaisimme lastata kyytiin kävijämittauksen (Google Analytics ja Microsoft Clarity) sekä Google-kartan ja -arvostelut (SociableKIT). Ne voivat asettaa evästeitä. Mitään ei lastata ilman lupaasi.',
     more: 'Tietosuojaseloste', url: '/fi/tietosuoja.html', yes: 'Hyväksy ja lastaa kyytiin', no: 'Hylkää ja jätä pihalle',
     byeYes: 'Kiitos! Keksit ovat kyydissä.', byeNo: 'Selvä! Keksit jäävät pihalle.', again: 'Evästeasetukset',
-    map: 'Näytä kartta', mapNote: 'Kartta ladataan Googlelta, joka voi asettaa evästeitä.'
+    rev: 'Näytä Google-arvostelut', revNote: 'Arvostelut ladataan SociableKIT-palvelusta, joka voi asettaa evästeitä.', map: 'Näytä kartta', mapNote: 'Kartta ladataan Googlelta, joka voi asettaa evästeitä.'
   } : {
     label: 'Cookie choice', title: 'One small box before you move in',
-    text: 'We would like to load analytics cookies (Google Analytics and Microsoft Clarity). They show us which pages help people move. Nothing is loaded unless you say so.',
+    text: 'We would like to load visitor analytics (Google Analytics and Microsoft Clarity), the Google map and Google reviews (SociableKIT). They may set cookies. Nothing is loaded unless you say so.',
     more: 'Privacy policy', url: '/privacy-policy.html', yes: 'Accept and load them up', no: 'Reject and leave them behind',
     byeYes: 'Thanks! The cookies are on board.', byeNo: 'No problem! The cookies stay on the kerb.', again: 'Cookie settings',
-    map: 'Show the map', mapNote: 'The map loads from Google, which may set cookies.'
+    rev: 'Show Google reviews', revNote: 'Reviews load from the SociableKIT service, which may set cookies.', map: 'Show the map', mapNote: 'The map loads from Google, which may set cookies.'
   };
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -46,6 +46,21 @@
       g.innerHTML = '<button type="button" class="tm-btn">📍 ' + T.map + '</button><span>' + T.mapNote + '</span>';
       g.querySelector('button').onclick = function () { showMap(f); };
       f.parentNode.insertBefore(g, f);
+    });
+  }
+  function showReviews(d) {
+    var c = d.parentNode.querySelector('.tm-rev-gate'); if (c) c.remove();
+    if (document.getElementById('tm-rev')) return;
+    var s = document.createElement('script'); s.id = 'tm-rev'; s.src = 'https://widgets.sociablekit.com/google-reviews/widget.js'; s.defer = true; document.body.appendChild(s);
+  }
+  function reviews() {
+    document.querySelectorAll('[data-embed-id]').forEach(function (d) {
+      if (get() === 'yes') return showReviews(d);
+      if (d.parentNode.querySelector('.tm-rev-gate')) return;
+      var g = document.createElement('div'); g.className = 'tm-map-gate tm-rev-gate';
+      g.innerHTML = '<button type="button" class="tm-btn">⭐ ' + T.rev + '</button><span>' + T.revNote + '</span>';
+      g.querySelector('button').onclick = function () { showReviews(d); };
+      d.parentNode.insertBefore(g, d);
     });
   }
   var css = '.tm-c{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:560px;margin:0 auto;background:#131926;color:#F9FAFB;border:1px solid #1E293B;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;animation:tmUp .45s cubic-bezier(.2,.8,.2,1)}' +
@@ -84,7 +99,7 @@
       var v = b.getAttribute('data-v'), before = get(); set(v);
       d.classList.add(v === 'yes' ? 'tm-yes' : 'tm-no');
       d.querySelector('.tm-b').innerHTML = '<div class="tm-bye">' + (v === 'yes' ? T.byeYes : T.byeNo) + '</div>';
-      if (v === 'yes') { loadAnalytics(); maps(); } else clearAnalyticsCookies();
+      if (v === 'yes') { loadAnalytics(); maps(); reviews(); } else clearAnalyticsCookies();
       setTimeout(function () { d.remove(); if (v === 'no' && before === 'yes') location.reload(); }, 2100);
     });
   }
@@ -92,7 +107,7 @@
     var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
     var f = document.querySelector('footer .copyright') || document.querySelector('footer') || document.body.querySelector('.container');
     if (f) { var a = document.createElement('button'); a.type = 'button'; a.className = 'tm-again'; a.textContent = '🍪 ' + T.again; a.onclick = open; f.appendChild(a); }
-    maps();
+    maps(); reviews();
     if (get() === 'yes') loadAnalytics(); else if (get() !== 'no') open();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
