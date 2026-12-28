@@ -16,18 +16,27 @@
   "pricing": {
     "currency": "EUR",
     "vat_included": true,
-    "van_m3": 15,
     "plans": {
+      "small": {
+        "per_hour": 85,
+        "van_m3": 15,
+        "crew": "driver who helps to carry",
+        "suits": "studio or 1 bedroom"
+      },
       "van": {
         "per_hour": 100,
-        "crew": "driver who helps to carry"
+        "van_m3": 17,
+        "crew": "driver who helps to carry",
+        "suits": "2-3+ bedrooms"
       },
       "helper": {
         "per_hour": 135,
+        "van_m3": 17,
         "crew": "2 movers"
       },
       "helper2": {
         "per_hour": 155,
+        "van_m3": 17,
         "crew": "3 movers"
       }
     },
@@ -75,6 +84,7 @@
       },
       "plan": {
         "enum": [
+          "small",
           "van",
           "helper",
           "helper2"

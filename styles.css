@@ -1085,6 +1085,12 @@ a.svc .prop-text p { max-width: none; margin: 0; }
 [data-theme="light"].page main li a, [data-theme="light"] .page main li a { color: #15803D; }
 .card-top { position: relative; border-width: 2px; }
 .top-badge { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); background: #15803D; color: #fff; font-size: 13px; font-weight: 800; padding: 6px 14px; border-radius: 20px; white-space: nowrap; }
+.plans-note { margin-top: -8px; font-size: 15px; }
+.plans-note a { color: var(--primary); }
+[data-theme="light"] .plans-note a { color: #15803D; }
+.calc-output-grid { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 768px) { .grid.plans4 { display: grid; grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .grid.plans4 { grid-template-columns: repeat(4, 1fr); gap: 18px; } .plans4 .card { padding-left: 20px; padding-right: 20px; } .plans4 .card-header h3 { min-height: 3.2em; } .plans4 .card-header > p { min-height: 4.6em; } .plans4 .price span { display: block; } }
 .page code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: .92em; overflow-wrap: anywhere; }
 .page td code { overflow-wrap: normal; }
 .page main > ul:not(.service-list) { padding-left: 20px; line-height: 1.9; }

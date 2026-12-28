@@ -11,7 +11,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TampereMove — Affordable Moving Service Tampere | Halpa Muuttoauto & Muuttoapu Muuttopalvelu Kuljetus</title>
     <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants">
-    <meta name="description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
+    <meta name="description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €85/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
     <meta name="keywords" content="muuttoauto Tampere, moving service Tampere, halpa muutto Tampere, muuttoapu, opiskelijamuutto, van and driver, cheap moving Tampere, Pirkanmaa moving, muuttopalvelu Tampere">
     <link rel="canonical" href="https://tamperemove.fi/">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/">
@@ -20,7 +20,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TampereMove">
     <meta property="og:title" content="TampereMove — Affordable Moving Service Tampere | Halpa Muuttoauto &amp; Muuttoapu Muuttopalvelu Kuljetus">
-    <meta property="og:description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
+    <meta property="og:description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €85/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
     <meta property="og:url" content="https://tamperemove.fi/">
     <meta property="og:locale" content="en_GB">
     <meta property="og:image" content="https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp">
@@ -52,7 +52,7 @@
       "image": "https://tamperemove.fi/assets/office-move-tampere-university-campus-tampere.webp",
       "telephone": "+358449318824",
       "email": "tyozyoy@gmail.com",
-      "priceRange": "€100–€155 / h",
+      "priceRange": "€85–€155 / h",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Insinöörinkatu 60 C 240",
@@ -124,7 +124,23 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Driver + Large Van"
+            "name": "Small Move: Driver + Large Van",
+            "description": "Perfect for a studio or 1 bedroom. You carry together with the driver. 15 m³ van."
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 85,
+            "priceCurrency": "EUR",
+            "unitCode": "HUR",
+            "valueAddedTaxIncluded": true
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Driver + XL Van",
+            "description": "More space for bigger homes. You carry together with the driver. 17 m³ XL van."
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
@@ -138,7 +154,8 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Driver + Van + 1 Helper"
+            "name": "Driver + XL Van + 1 Helper",
+            "description": "Two movers in total. Best for most apartments. 17 m³ XL van."
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
@@ -152,7 +169,8 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Driver + Van + 2 Helpers"
+            "name": "Driver + XL Van + 2 Helpers",
+            "description": "Three movers in total. Best for larger homes and offices. 17 m³ XL van."
           },
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
@@ -400,7 +418,7 @@
                     <h3>
                         Designed to Make Every Move Faster, Safer and Less Stressful
                     </h3>
-                    <p>Our experienced movers arrive with spacious 15 m³ moving vans and professional lifting equipment, so you save time and your belongings are well protected.</p>
+                    <p>Our experienced movers arrive with spacious 15 m³ and 17 m³ moving vans and professional lifting equipment, so you save time and your belongings are well protected.</p>
 
                     <ul class="proof-bullets">
                         <li><span>✔</span> Safe transport of furniture, appliances and electronics</li>
@@ -415,63 +433,79 @@
 
 
 
-        <h2 class="section-title" id="pricing">Choose From 3 Simple Plans</h2>
+        <h2 class="section-title" id="pricing">Choose From 4 Simple Plans</h2>
         <p class="section-subtitle">Straightforward rates designed to make budgeting easy for everyone. <br>No hidden charges or surprises later.</p>
 
-        <section class="grid">
+        <section class="grid plans4">
             <div class="card">
                 <div class="card-header">
-                    <h3><span>Driver + Large Van</span></h3>
-                    <p>Best for small moves. You carry together with the driver.</p>
+                    <h3><span>Small Move: Driver + Large Van</span></h3>
+                    <p>Perfect for a studio or 1 bedroom. You carry together with the driver.</p>
+                    <div class="price">€85 <span>/ hour (including VAT)</span></div>
+                </div>
+                <ul class="features-list">
+                    <li>Large 15 m³ moving van</li>
+                    <li>Room for a studio or 1-bedroom home</li>
+                    <li>Driver helps you load, carry and unload</li>
+                    <li>No extra charge for stairs, nights or holidays</li>
+                </ul>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('small')">Select Small Move</button>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3><span>Driver + XL Van</span></h3>
+                    <p>More space for bigger homes. You carry together with the driver.</p>
                     <div class="price">€100 <span>/ hour (including VAT)</span></div>
                 </div>
                 <ul class="features-list">
-                    <li>Large 15m³ moving van</li>
+                    <li>Extra large 17 m³ moving van</li>
+                    <li>Room for homes with 2–3+ bedrooms</li>
                     <li>Professional driver who helps you load, carry and unload</li>
                     <li>Free use of moving blankets, straps & dollies</li>
-                    <li>No extra charge for nights or holidays</li>
                 </ul>
-                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Select Van + Driver</button>
+                <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Select XL Van + Driver</button>
             </div>
             <div class="card card-top" style="border-color: var(--primary);">
                 <span class="top-badge">★ Most chosen by customers</span>
                 <div class="card-header">
-                    <h3><span>Driver + Van + 1 Helper</span></h3>
+                    <h3><span>Driver + XL Van + 1 Helper</span></h3>
                     <p>Two movers in total. Best for most apartments.</p>
                     <div class="price">€135 <span>/ hour (including VAT)</span></div>
                 </div>
                 <ul class="features-list">
-                    <li>Large 15m³ moving van</li>
+                    <li>Extra large 17 m³ moving van</li>
+                    <li>Room for homes with 2–3+ bedrooms</li>
                     <li>Driver and helper both carry: 2 movers</li>
                     <li>We handle all heavy furniture, beds & boxes</li>
-                    <li>No extra charge for stairs, nights or holidays</li>
                 </ul>
                 <button type="button" class="btn btn-primary" style="margin-top:auto" onclick="selectPlanAndScroll('helper')">Select 2 Movers</button>
             </div>
             <div class="card">
                 <div class="card-header">
-                    <h3><span>Driver + Van + 2 Helpers</span></h3>
+                    <h3><span>Driver + XL Van + 2 Helpers</span></h3>
                     <p>Three movers in total. Best for larger homes and offices.</p>
                     <div class="price">€155 <span>/ hour (including VAT)</span></div>
                 </div>
                 <ul class="features-list">
-                    <li>Large 15m³ moving van</li>
+                    <li>Extra large 17 m³ moving van</li>
+                    <li>Room for homes with 2–3+ bedrooms</li>
                     <li>Driver and two helpers carry: 3 movers</li>
                     <li>Fastest choice for stairs and heavy items</li>
-                    <li>No extra charge for stairs, nights or holidays</li>
                 </ul>
                 <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('helper2')">Select 3 Movers</button>
             </div>
         </section>
+        <p class="section-subtitle plans-note">Stairs, nights, holidays and weekends cost nothing extra in any plan. Very full or larger homes may need two trips: check the <a href="/guides/van-size-calculator.html">van size calculator</a> or send us photos.</p>
 
         <section class="price-table-wrap">
             <h3>What you pay in total</h3>
             <table class="price-table">
                 <thead><tr><th scope="col">Plan</th><th scope="col">Up to 1 h</th><th scope="col">1.5 h</th><th scope="col">2 h</th><th scope="col">2.5 h</th></tr></thead>
                 <tbody>
-                    <tr><th scope="row">Van + driver who helps</th><td>€100</td><td>€150</td><td>€200</td><td>€250</td></tr>
-                    <tr><th scope="row">2 movers</th><td>€135</td><td>€202.50</td><td>€270</td><td>€337.50</td></tr>
-                    <tr><th scope="row">3 movers</th><td>€155</td><td>€232.50</td><td>€310</td><td>€387.50</td></tr>
+                    <tr><th scope="row">15 m³ van + driver who helps</th><td>€85</td><td>€127.50</td><td>€170</td><td>€212.50</td></tr>
+                    <tr><th scope="row">XL van + driver who helps</th><td>€100</td><td>€150</td><td>€200</td><td>€250</td></tr>
+                    <tr><th scope="row">XL van + 2 movers</th><td>€135</td><td>€202.50</td><td>€270</td><td>€337.50</td></tr>
+                    <tr><th scope="row">XL van + 3 movers</th><td>€155</td><td>€232.50</td><td>€310</td><td>€387.50</td></tr>
                 </tbody>
             </table>
             <p>All prices include VAT. No minimum booking hours: the first hour is billed in full, then every 30 minutes.</p>
@@ -493,8 +527,12 @@
                 <h4>Drag the green dot to change the estimated hours.</h4>
             </div>
             <div class="calc-output-grid">
+                <div class="calc-output-box" id="calcBoxSmall">
+                    <h5>Small Move</h5>
+                    <p>€<span id="calcPriceSmall" style="color:inherit">255</span><span> total (incl. VAT)</span></p>
+                </div>
                 <div class="calc-output-box" id="calcBoxVan">
-                    <h5>Van + Driver</h5>
+                    <h5>XL Van + Driver</h5>
                     <p>€<span id="calcPriceVan" style="color:inherit">300</span><span> total (incl. VAT)</span></p>
                 </div>
                 <div class="calc-output-box" id="calcBoxHelper">
@@ -569,10 +607,11 @@
                     </div>
                     <div class="form-group">
                         <label for="plan-select">Moving Plan</label>
-                        <select id="plan-select" name="plan" toolparamdescription="van = 15 m3 van and a driver who helps, 100 EUR/h. helper = 2 movers, 135 EUR/h. helper2 = 3 movers, 155 EUR/h. VAT included." class="form-control" onchange="syncFormToCalculator()" required>
-                            <option value="van">Driver + Van (€100/h)</option>
-                            <option value="helper">Driver + Van + 1 Helper (€135/h)</option>
-                            <option value="helper2">Driver + Van + 2 Helpers (€155/h)</option>
+                        <select id="plan-select" name="plan" toolparamdescription="small = 15 m3 van and a driver who helps, for a studio or 1 bedroom, 85 EUR/h. van = 17 m3 XL van and a driver who helps, for 2-3+ bedrooms, 100 EUR/h. helper = XL van and 2 movers, 135 EUR/h. helper2 = XL van and 3 movers, 155 EUR/h. VAT included." class="form-control" onchange="syncFormToCalculator()" required>
+                            <option value="small">Small Move, studio or 1 bedroom: Driver + Large Van (€85/h)</option>
+                            <option value="van" selected>2–3+ bedrooms: Driver + XL Van (€100/h)</option>
+                            <option value="helper">Driver + XL Van + 1 Helper (€135/h)</option>
+                            <option value="helper2">Driver + XL Van + 2 Helpers (€155/h)</option>
                         </select>
                     </div>
                 </div>
@@ -780,10 +819,12 @@
 
             document.getElementById('calcHoursValue').innerText = hours;
 
+            const finalSmallPrice = Math.max(0, (hours * 85) - discountAmount);
             const finalVanPrice = Math.max(0, (hours * 100) - discountAmount);
             const finalHelperPrice = Math.max(0, (hours * 135) - discountAmount);
             const finalHelper2Price = Math.max(0, (hours * 155) - discountAmount);
 
+            document.getElementById('calcPriceSmall').innerText = finalSmallPrice;
             document.getElementById('calcPriceVan').innerText = finalVanPrice;
             document.getElementById('calcPriceHelper').innerText = finalHelperPrice;
             document.getElementById('calcPriceHelper2').innerText = finalHelper2Price;
@@ -793,7 +834,7 @@
 
         function syncFormToCalculator() {
             const currentSelectedPlan = document.getElementById('plan-select').value;
-            const boxes = { van: 'calcBoxVan', helper: 'calcBoxHelper', helper2: 'calcBoxHelper2' };
+            const boxes = { small: 'calcBoxSmall', van: 'calcBoxVan', helper: 'calcBoxHelper', helper2: 'calcBoxHelper2' };
             Object.keys(boxes).forEach(plan => {
                 document.getElementById(boxes[plan]).classList.toggle('highlighted-plan', plan === currentSelectedPlan);
             });
