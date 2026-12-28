@@ -1030,3 +1030,32 @@ footer { background: #05080d; border-top: 1px solid var(--border); padding: 40px
         .modal-btn-group { flex-direction: row; }
         .modal-btn { flex: 1; }
     }
+
+/* 2026-12: footer lines no longer run through the text; smaller label after the calculator result */
+.copyright .footer-copyright-link, footer .footer-links .phone-link { border-top: none; padding-top: 0; margin-top: 0; }
+.copyright .footer-copyright-link { display: inline-block; padding: 4px 0; }
+.calc-output-box p span:last-child { font-size: 13px; font-weight: 600; }
+.svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; margin: 24px 0 36px; }
+a.svc { text-decoration: none; color: inherit; }
+a.svc .prop-text h3 { font-size: 17px; font-weight: 700; margin: 0 0 6px; color: var(--text-main); }
+a.svc .prop-text p { max-width: none; margin: 0; }
+.page h2 { font-size: 1.6rem; margin: 40px 0 16px; color: var(--primary); }
+.page main { max-width: 850px; padding-top: 40px; padding-bottom: 40px; }
+.page main p, .page main li { color: var(--text-muted); }
+.page .btn-primary { width: 100%; margin-top: 32px; }
+.page a.utility-btn { text-decoration: none; }
+.page .crumbs { font-size: 14px; margin-bottom: 18px; }
+.page .crumbs a, .page main p a { color: var(--primary); }
+[data-theme="light"].page .crumbs a, [data-theme="light"] .page main p a, [data-theme="light"] .page .crumbs a { color: #15803D; }
+.page .split { display: grid; grid-template-columns: 1.2fr .8fr; gap: 32px; align-items: center; }
+.page .split img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; }
+.page details { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 20px; margin-bottom: 12px; }
+.page summary { font-weight: 700; cursor: pointer; color: var(--text-main); }
+.page details p { margin: 12px 0 0; }
+.page table { width: 100%; border-collapse: collapse; margin: 16px 0; background: var(--bg-card); }
+.page th, .page td { border: 1px solid var(--border); padding: 12px; text-align: left; }
+.page th { color: var(--text-main); } .page td { color: var(--text-muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.chips a { border: 1px solid var(--border); background: var(--bg-card); color: var(--text-main); padding: 9px 14px; border-radius: 20px; text-decoration: none; font-size: 14px; }
+.chips a:hover { border-color: var(--primary); }
+@media (max-width: 700px) { .page .split { grid-template-columns: 1fr; } }

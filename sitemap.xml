@@ -1,49 +1,563 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tamperemove.fi/</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/"/>
   </url>
   <url>
     <loc>https://tamperemove.fi/about.html</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/tietoa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/about.html"/>
   </url>
-
+  <url>
+    <loc>https://tamperemove.fi/fi/tietoa.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/tietoa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/about.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/privacy-policy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/tietosuoja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/tietosuoja.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/tietosuoja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/privacy-policy.html"/>
+  </url>
   <url>
     <loc>https://tamperemove.fi/areas/hervanta.html</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/hervanta.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/hervanta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/hervanta.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/hervanta.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/hervanta.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/hervanta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/hervanta.html"/>
   </url>
   <url>
     <loc>https://tamperemove.fi/areas/kaleva.html</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kaleva.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kaleva.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kaleva.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/kaleva.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kaleva.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kaleva.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kaleva.html"/>
   </url>
   <url>
     <loc>https://tamperemove.fi/areas/vuores.html</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/vuores.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/vuores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/vuores.html"/>
   </url>
-
-  <url><loc>https://tamperemove.fi/areas/hervanta/lumo.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/mikontalo.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/paawola.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/sato.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/tuulanhovi.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/veikkola.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tamperemove.fi/areas/hervanta/wainola.html</loc><lastmod>2026-05-23</lastmod><priority>0.6</priority></url>
-
   <url>
-    <loc>https://tamperemove.fi/404.html</loc>
-    <lastmod>2026-05-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.1</priority>
+    <loc>https://tamperemove.fi/fi/alueet/vuores.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/vuores.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/vuores.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/vuores.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/lumo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/mikontalo.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/paawola.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/sato.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/tuulanhovi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/veikkola.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/hervanta/wainola.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/van-and-driver.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/van-and-driver.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/pakettiauto-ja-kuljettaja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/van-and-driver.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/pakettiauto-ja-kuljettaja.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/van-and-driver.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/pakettiauto-ja-kuljettaja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/van-and-driver.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/two-person-crew-and-van.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/two-person-crew-and-van.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/muuttomies-ja-pakettiauto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/two-person-crew-and-van.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/muuttomies-ja-pakettiauto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/two-person-crew-and-van.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/muuttomies-ja-pakettiauto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/two-person-crew-and-van.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/student-moving.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/student-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/opiskelijamuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/student-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/opiskelijamuutto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/student-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/opiskelijamuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/student-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/furniture-transport.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/furniture-transport.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/huonekalukuljetus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/furniture-transport.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/huonekalukuljetus.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/furniture-transport.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/huonekalukuljetus.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/furniture-transport.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/office-moving.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/office-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/toimistomuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/office-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/toimistomuutto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/office-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/toimistomuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/office-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/long-distance-moving.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/long-distance-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kaukomuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/long-distance-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/kaukomuutto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/long-distance-moving.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kaukomuutto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/long-distance-moving.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/move-out-cleaning.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/move-out-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/muuttosiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/move-out-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/muuttosiivous.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/move-out-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/muuttosiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/move-out-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/move-in-cleaning.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/move-in-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/sisaanmuuttosiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/move-in-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/sisaanmuuttosiivous.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/move-in-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/sisaanmuuttosiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/move-in-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/regular-home-cleaning.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/regular-home-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kotisiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/regular-home-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/kotisiivous.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/regular-home-cleaning.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kotisiivous.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/regular-home-cleaning.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/furniture-assembly.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/furniture-assembly.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/huonekalujen-kokoaminen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/furniture-assembly.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/huonekalujen-kokoaminen.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/furniture-assembly.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/huonekalujen-kokoaminen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/furniture-assembly.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/temporary-storage.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/temporary-storage.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/valiaikainen-varastointi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/temporary-storage.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/valiaikainen-varastointi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/temporary-storage.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/valiaikainen-varastointi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/temporary-storage.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/eco-pickup-and-donation.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/eco-pickup-and-donation.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kierratys-ja-lahjoitusnouto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/eco-pickup-and-donation.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/kierratys-ja-lahjoitusnouto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/eco-pickup-and-donation.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/kierratys-ja-lahjoitusnouto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/eco-pickup-and-donation.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/fridge-stocking.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/fridge-stocking.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/jaakaapin-taydennys.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/fridge-stocking.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/jaakaapin-taydennys.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/fridge-stocking.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/jaakaapin-taydennys.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/fridge-stocking.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/tech-setup.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/tech-setup.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/tekninen-asennusapu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/tech-setup.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/tekninen-asennusapu.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/tech-setup.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/tekninen-asennusapu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/tech-setup.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/services/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/palvelut/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/services/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/palvelut/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/services/"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/city-centre.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/city-centre.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/keskusta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/city-centre.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/keskusta.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/city-centre.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/keskusta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/city-centre.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/tammela.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/tammela.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/tammela.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/tammela.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/tammela.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/tammela.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/tammela.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/tammela.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/pispala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/pispala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/pispala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/pispala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/pispala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/pispala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/pispala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/pispala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/harmala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/harmala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/harmala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/harmala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/harmala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/harmala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/harmala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/harmala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/lielahti.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/lielahti.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/lielahti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/lielahti.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/lielahti.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/lielahti.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/lielahti.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/lielahti.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/tesoma.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/tesoma.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/tesoma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/tesoma.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/tesoma.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/tesoma.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/tesoma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/tesoma.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/kaukajarvi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kaukajarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kaukajarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kaukajarvi.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/kaukajarvi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kaukajarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kaukajarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kaukajarvi.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/linnainmaa.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/linnainmaa.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/linnainmaa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/linnainmaa.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/linnainmaa.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/linnainmaa.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/linnainmaa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/linnainmaa.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/nokia.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/nokia.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/nokia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/nokia.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/nokia.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/nokia.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/nokia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/nokia.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/pirkkala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/pirkkala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/pirkkala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/pirkkala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/pirkkala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/pirkkala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/pirkkala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/pirkkala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/lempaala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/lempaala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/lempaala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/lempaala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/lempaala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/lempaala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/lempaala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/lempaala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/ylojarvi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/ylojarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/ylojarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/ylojarvi.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/ylojarvi.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/ylojarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/ylojarvi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/ylojarvi.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/kangasala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kangasala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kangasala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kangasala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/kangasala.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/kangasala.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/kangasala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/kangasala.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/areas/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/alueet/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/areas/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/alueet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/areas/"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/guides/moving-cost-tampere.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/moving-cost-tampere.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/muuton-hinta-tampere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/moving-cost-tampere.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/oppaat/muuton-hinta-tampere.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/moving-cost-tampere.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/muuton-hinta-tampere.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/moving-cost-tampere.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/guides/van-size-calculator.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/van-size-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/pakulaskuri.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/van-size-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/oppaat/pakulaskuri.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/van-size-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/pakulaskuri.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/van-size-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/guides/moving-checklist.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/moving-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/muuttolista.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/moving-checklist.html"/>
+  </url>
+  <url>
+    <loc>https://tamperemove.fi/fi/oppaat/muuttolista.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tamperemove.fi/guides/moving-checklist.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://tamperemove.fi/fi/oppaat/muuttolista.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tamperemove.fi/guides/moving-checklist.html"/>
   </url>
 </urlset>
