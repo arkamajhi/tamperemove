@@ -10,6 +10,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TampereMove — Affordable Moving Service Tampere | Halpa Muuttoauto & Muuttoapu Muuttopalvelu Kuljetus</title>
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants">
     <meta name="description" content="Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!">
     <meta name="keywords" content="muuttoauto Tampere, moving service Tampere, halpa muutto Tampere, muuttoapu, opiskelijamuutto, van and driver, cheap moving Tampere, Pirkanmaa moving, muuttopalvelu Tampere">
     <link rel="canonical" href="https://tamperemove.fi/">
@@ -79,11 +80,11 @@
         },
         {
           "@type": "AdministrativeArea",
-          "name": "Pirkkala"
+          "name": "Nokia"
         },
         {
           "@type": "AdministrativeArea",
-          "name": "Nokia"
+          "name": "Pirkkala"
         },
         {
           "@type": "AdministrativeArea",
@@ -91,7 +92,31 @@
         },
         {
           "@type": "AdministrativeArea",
+          "name": "Ylöjärvi"
+        },
+        {
+          "@type": "AdministrativeArea",
           "name": "Kangasala"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Valkeakoski"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Akaa"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Hämeenkyrö"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Orivesi"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Sastamala"
         }
       ],
       "makesOffer": [
@@ -151,6 +176,34 @@
         ],
         "opens": "00:00",
         "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+358449318824",
+        "url": "https://wa.me/358449318824",
+        "email": "tyozyoy@gmail.com",
+        "availableLanguage": [
+          "en",
+          "fi"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Request a move",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://tamperemove.fi/#book&from={from}&to={to}&date={date}&time={time}&plan={plan}",
+          "inLanguage": "en",
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "Reservation",
+          "name": "Moving booking request"
+        }
       }
     },
     {
@@ -158,14 +211,6 @@
       "@id": "https://tamperemove.fi/#faq",
       "inLanguage": "en",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Are my belongings insured during the move?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Not by us. We do not currently have liability insurance or moving insurance. We are still responsible for damage as Finnish law says, and compensation for goods is normally limited to €20 per kilogram. Check whether your own home insurance covers moving, and carry valuable items yourself."
-          }
-        },
         {
           "@type": "Question",
           "name": "When exactly does my hourly billing start and stop?",
@@ -196,6 +241,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a reuse centre or a storage unit, even during the move itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if something gets damaged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We handle your belongings with care. Our responsibility follows Finnish law and our Terms. Many home insurance policies cover moving, so it's worth checking yours."
           }
         }
       ]
@@ -234,7 +287,7 @@
 
     <header>
         <div class="container nav-container">
-            <a href="#" class="logo">Tampere<span>Move</span></a>
+            <a href="/" class="logo">Tampere<span>Move</span></a>
             <div class="nav-right">
                 <a href="tel:+358449318824" class="btn-call-nav">📞 <span>Call</span></a>
                 <button class="utility-btn" onclick="toggleTheme()" id="themeToggleBtn" aria-label="Toggle theme">🌙</button>
@@ -306,7 +359,6 @@
                     <img src="assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
                          alt="Professional home, apartment, office and university moving services by Tampere Move in Tampere"
                          class="proof-img" loading="lazy">
-                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Illustrative image</figcaption>
                 </figure>
 
                 <div class="proof-text-side">
@@ -318,35 +370,13 @@
                     <h3>
                         Professional Moving Services for Homes, Apartments, Businesses and Universities
                     </h3>
-
-                    <p>
-                        Every successful move begins with careful planning and ends with complete peace of mind. Whether you are relocating from a studio apartment, moving your family into a new home, or organising a large office or university relocation, Tampere Move delivers a professional moving experience built on reliability, efficiency and attention to detail.
-                    </p>
+                    <p>From a studio apartment to a family home, a large office or a university department, Tampere Move plans your relocation carefully and carries it out with attention to detail.</p>
 
                     <ul class="proof-bullets">
-                        <li>
-                            <span>✔</span> Apartment and home moving specialists throughout Tampere
-                        </li>
-
-                        <li>
-                            <span>✔</span> Professional office, commercial and university moving services
-                        </li>
-
-                        <li>
-                            <span>✔</span> Moves for businesses, students and private customers
-                        </li>
-
-                        <li>
-                            <span>✔</span> Safe transport of furniture, electronics and valuable belongings
-                        </li>
-
-                        <li>
-                            <span>✔</span> Large 15 m³ vans and proper moving equipment
-                        </li>
-
-                        <li>
-                            <span>✔</span> Transparent pricing with reliable local customer service
-                        </li>
+                        <li><span>✔</span> Apartment and home moving specialists for private customers and students</li>
+                        <li><span>✔</span> Office, commercial and university relocations for businesses</li>
+                        <li><span>✔</span> Reliable local customer service throughout Tampere</li>
+                        <li><span>✔</span> Transparent pricing with no hidden fees</li>
                     </ul>
 
                 </div>
@@ -359,7 +389,6 @@
                     <img src="assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
                          alt="Professional movers using moving vans for apartment, home and office relocation in Tampere"
                          class="proof-img" loading="lazy">
-                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Illustrative image</figcaption>
                 </figure>
 
                 <div class="proof-text-side">
@@ -371,35 +400,13 @@
                     <h3>
                         Designed to Make Every Move Faster, Safer and Less Stressful
                     </h3>
-
-                    <p>
-                        Moving is about more than transporting belongings from one address to another. It requires planning, experience and the right equipment to protect your property while saving valuable time. Whether you're moving to a new apartment, relocating your family home or transferring an office or business, Tampere Move provides experienced movers, spacious 15 m³ moving vans and professional lifting equipment to ensure every move is completed safely and efficiently.
-                    </p>
+                    <p>Our experienced movers arrive with spacious 15 m³ moving vans and professional lifting equipment, so you save time and your belongings are well protected.</p>
 
                     <ul class="proof-bullets">
-                        <li>
-                            <span>✔</span> Home, apartment, office and commercial moving specialists
-                        </li>
-
-                        <li>
-                            <span>✔</span> Large 15 m³ vans for faster and more efficient relocations
-                        </li>
-
-                        <li>
-                            <span>✔</span> Careful handling of your furniture
-                        </li>
-
-                        <li>
-                            <span>✔</span> Careful transport of furniture, appliances, electronics and fragile belongings
-                        </li>
-
-                        <li>
-                            <span>✔</span> Fast, reliable and affordable moving services throughout Tampere
-                        </li>
-
-                        <li>
-                            <span>✔</span> Flexible scheduling and transparent pricing with no hidden fees
-                        </li>
+                        <li><span>✔</span> Safe transport of furniture, appliances and electronics</li>
+                        <li><span>✔</span> Careful handling of fragile and valuable items</li>
+                        <li><span>✔</span> Fast, efficient and affordable, from one sofa to a whole home</li>
+                        <li><span>✔</span> Flexible scheduling, day or night</li>
                     </ul>
 
                 </div>
@@ -426,7 +433,8 @@
                 </ul>
                 <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Select Van + Driver</button>
             </div>
-            <div class="card" style="border-color: var(--primary);">
+            <div class="card card-top" style="border-color: var(--primary);">
+                <span class="top-badge">★ Most chosen by customers</span>
                 <div class="card-header">
                     <h3><span>Driver + Van + 1 Helper</span></h3>
                     <p>Two movers in total. Best for most apartments.</p>
@@ -467,7 +475,6 @@
                 </tbody>
             </table>
             <p>All prices include VAT. No minimum booking hours: the first hour is billed in full, then every 30 minutes.</p>
-            <p style="margin-top:8px">ℹ️ We do not currently have liability or moving insurance. <a href="/terms.html#insurance" style="color:#16A34A;font-weight:600">What this means for you</a></p>
         </section>
 
         <section class="student-banner">
@@ -481,7 +488,7 @@
                 <h4>Estimate Your Total Cost</h4>
                 <div class="calc-hours-display" aria-live="polite"><span id="calcHoursValue">3</span> <span>Hours</span></div>
             </div>
-            <input type="range" min="1" max="10" value="3" class="slider-control" id="calcSlider" oninput="updateCalculatedPrices()" aria-label="Estimate shift timeline duration hours">
+            <input type="range" min="1" max="4" value="3" class="slider-control" id="calcSlider" oninput="updateCalculatedPrices()" aria-label="Estimate shift timeline duration hours">
             <div class="calc-title-row">
                 <h4>Drag the green dot to change the estimated hours.</h4>
             </div>
@@ -527,31 +534,32 @@
                 <p>Thank you! We have received your details. We will text your mobile phone within 15 minutes to confirm availability.</p>
             </div>
 
-            <form id="bookingForm" onsubmit="event.preventDefault(); handleBookingSubmit();">
+            <form id="bookingForm" toolname="request_moving_booking" tooldescription="Send TampereMove a free, non-binding request for a move in the Tampere region, Finland. Ask the person who is moving for permission before sending. The booking is made only when TampereMove confirms it by phone." onsubmit="event.preventDefault(); handleBookingSubmit();">
+                <p id="prefillNote" hidden role="status" style="background:rgba(34,197,94,.12);border:1px solid #22C55E;border-radius:8px;padding:12px;font-size:14px;margin-bottom:16px">We filled in some details from your link. Please check them, add your phone number and send.</p>
                 <div class="form-group">
                     <label for="from-address">Pick-up Address (Where from?)</label>
-                    <input type="text" id="from-address" class="form-control" placeholder="Hervanta, Kaleva, Keskusta..." required>
+                    <input type="text" id="from-address" name="from" toolparamdescription="Pick-up address or district, for example &quot;Insinöörinkatu 60 A 1, Tampere&quot;" class="form-control" placeholder="Hervanta, Kaleva, Keskusta..." required>
                 </div>
 
                 <div class="form-group">
                     <label for="to-address">Destination Address (Where to?)</label>
-                    <input type="text" id="to-address" class="form-control" placeholder="Street name and city..." required>
+                    <input type="text" id="to-address" name="to" toolparamdescription="Destination address or district" class="form-control" placeholder="Street name and city..." required>
                 </div>
 
                 <div class="form-group">
                     <label for="phone-number">Mobile Phone Number</label>
-                    <input type="tel" id="phone-number" class="form-control" placeholder="+358..." required>
+                    <input type="tel" id="phone-number" name="phone" toolparamdescription="Mobile number of the person who is moving, with country code. TampereMove confirms the booking on this number." autocomplete="tel" class="form-control" placeholder="+358..." required>
                     <span class="privacy-notice">🔒 Required strictly to coordinate your booking arrival. We never save your number for marketing, and we absolutely do not send spam or advertisements.</span>
                 </div>
 
                 <div class="form-row-3">
                     <div class="form-group">
                         <label for="move-date">Preferred Date</label>
-                        <input type="date" id="move-date" class="form-control" onclick="this.showPicker();" required>
+                        <input type="date" id="move-date" name="date" toolparamdescription="Moving date, YYYY-MM-DD, from today to one year ahead" class="form-control" onclick="this.showPicker();" required>
                     </div>
                     <div class="form-group">
                         <label for="move-time">Preferred Time</label>
-                        <select id="move-time" class="form-control" required>
+                        <select id="move-time" name="time" toolparamdescription="Morning 08-12, Afternoon 12-16, Evening 16-20, Night 20-08, or Urgent for as soon as possible" class="form-control" required>
                             <option value="Morning">Morning (08:00 - 12:00)</option>
                             <option value="Afternoon">Afternoon (12:00 - 16:00)</option>
                             <option value="Evening">Evening (16:00 - 20:00)</option>
@@ -561,7 +569,7 @@
                     </div>
                     <div class="form-group">
                         <label for="plan-select">Moving Plan</label>
-                        <select id="plan-select" class="form-control" onchange="syncFormToCalculator()" required>
+                        <select id="plan-select" name="plan" toolparamdescription="van = 15 m3 van and a driver who helps, 100 EUR/h. helper = 2 movers, 135 EUR/h. helper2 = 3 movers, 155 EUR/h. VAT included." class="form-control" onchange="syncFormToCalculator()" required>
                             <option value="van">Driver + Van (€100/h)</option>
                             <option value="helper">Driver + Van + 1 Helper (€135/h)</option>
                             <option value="helper2">Driver + Van + 2 Helpers (€155/h)</option>
@@ -572,13 +580,13 @@
 
                 <div class="form-group" style="margin-top: 10px;">
                     <label for="student-check">Are you a student?</label>
-                    <select id="student-check" class="form-control" onchange="updateCalculatedPrices()" required>
+                    <select id="student-check" name="student" toolparamdescription="Yes only if the person has a valid student card (10 EUR off the total)" class="form-control" onchange="updateCalculatedPrices()" required>
                         <option value="No">No, regular pricing applies</option>
                         <option value="Yes">Yes, applying my flat €10 student card discount</option>
                     </select>
                 </div>
 
-                <p class="privacy-notice" style="margin:14px 0">This is a free request, not a binding order. The booking is made only when we confirm it with you. By sending it you confirm that you have read our <a href="/terms.html" style="color:#16A34A">Terms</a> and <a href="/privacy-policy.html" style="color:#16A34A">Privacy Policy</a>. We do not currently have liability or moving insurance. <a href="/terms.html#insurance" style="color:#16A34A;font-weight:600">What this means for you</a></p>
+                <p class="privacy-notice" style="margin:14px 0">This is a free request, not a binding order. The booking is made only when we confirm it with you. By sending it you confirm that you have read our <a href="/terms.html" style="color:#16A34A">Terms</a> (prices, changes and liability) and <a href="/privacy-policy.html" style="color:#16A34A">Privacy Policy</a>. </p>
                 <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Send Booking Request</button>
             </form>
         </section>
@@ -634,15 +642,6 @@
             <p class="section-subtitle">Everything you need to know about our hourly moving service</p>
 
             <div class="faq-container">
-                <div class="faq-item">
-                    <button class="faq-trigger" onclick="toggleFaq(this)">
-                        <span>Are my belongings insured during the move?</span>
-                        <span class="faq-icon">▼</span>
-                    </button>
-                    <div class="faq-content">
-                        <p>Not by us. We do not currently have liability insurance or moving insurance. We are still responsible for damage as Finnish law says, and compensation for goods is normally limited to €20 per kilogram. Check whether your own home insurance covers moving, and carry valuable items yourself.</p>
-                    </div>
-                </div>
 
                 <div class="faq-item">
                     <button class="faq-trigger" onclick="toggleFaq(this)">
@@ -683,6 +682,15 @@
                         <p>Yes, easily. Because we charge by the hour, you can add as many stops as you need, such as a reuse centre or a storage unit, even during the move itself.</p>
                     </div>
                 </div>
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>What happens if something gets damaged?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>We handle your belongings with care. Our responsibility follows Finnish law and our <a href="/terms.html" style="color:#16A34A">Terms</a>. Many home insurance policies cover moving, so it's worth checking yours.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -704,6 +712,8 @@
                 <ul class="footer-links">
                     <li><a href="about.html">About TampereMove</a></li>
                     <li><a href="/services/">All services</a></li>
+                    <li><a href="/housing/">Housing companies</a></li>
+                    <li><a href="/guides/">Moving guides</a></li>
                     <li><a href="/guides/moving-cost-tampere.html">Moving prices</a></li>
                     <li><a href="/guides/van-size-calculator.html">Van size calculator</a></li>
                     <li><a href="/guides/moving-checklist.html">Moving checklist</a></li>
@@ -717,7 +727,7 @@
             <h4> &copy; 2026 TampereMove is a brand of <a class="footer-copyright-link" href="https://tyozy.com/">Tyozy</a><br> (Business ID 3549202-5)</h4>
             <h4>We provide apartment moves, furniture transport, and moving assistance in Tampere, across Pirkanmaa and surrounding municipalities.</h4>
 
-            <a class="footer-copyright-link" href="privacy-policy.html" data-translate-key="privacy">Privacy Policy</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/terms.html">Terms and Conditions</a><br><br>
+            <a class="footer-copyright-link" href="privacy-policy.html" data-translate-key="privacy">Privacy Policy</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/terms.html">Terms and Conditions</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/sitemap.html">Site map</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/ai-assistants.html">AI assistants</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 
@@ -910,23 +920,76 @@
                 student: document.getElementById('student-check').value
             };
 
-            fetch(GOOGLE_SCRIPT_URL, {
+            // 1) Google Sheets, exactly as before
+            const toSheet = fetch(GOOGLE_SCRIPT_URL, {
                 method: 'POST',
                 mode: 'no-cors',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(payload)
-            })
-            .then(() => {
-                bookingForm.style.display = 'none';
-                successPanel.style.display = 'block';
-                document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
-            })
-            .catch(err => {
-                console.error("Booking Error: ", err);
-                alert(currentLang === 'fi' ? 'Hups! Jotain meni vikaan. Yritä uudelleen.' : 'Oops! Something went wrong. Please try again.');
-                submitBtn.disabled = false;
+            });
+
+            // 2) Email through Web3Forms (the access key is public by design)
+            const label = id => { const el = document.getElementById(id); return el.options[el.selectedIndex].text; };
+            const stop = new AbortController();
+            const timer = setTimeout(() => stop.abort(), 10000);
+            const toEmail = fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                signal: stop.signal,
+                body: JSON.stringify({
+                    access_key: '53dd153d-84ed-4f9c-b76b-e821b7b8c377',
+                    subject: 'New move: ' + payload.fromAddress + ' → ' + payload.toAddress + ', ' + payload.moveDate,
+                    from_name: 'TampereMove booking form',
+                    'Phone': payload.phoneNumber,
+                    'From': payload.fromAddress,
+                    'To': payload.toAddress,
+                    'Date': payload.moveDate,
+                    'Time': label('move-time'),
+                    'Plan': label('plan-select'),
+                    'Student': payload.student,
+                    'Page language': currentLang === 'fi' ? 'Finnish' : 'English'
+                })
+            }).then(r => r.json()).then(r => { if (!r.success) throw new Error(r.message || 'Web3Forms error'); })
+              .finally(() => clearTimeout(timer));
+
+            // One failing channel must never lose a booking: the request counts as sent if either one worked
+            Promise.allSettled([toSheet, toEmail]).then(results => {
+                results.forEach(r => { if (r.status === 'rejected') console.error('Booking channel error: ', r.reason); });
+                if (results.some(r => r.status === 'fulfilled')) {
+                    bookingForm.style.display = 'none';
+                    successPanel.style.display = 'block';
+                    document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    alert(currentLang === 'fi' ? 'Hups! Jotain meni vikaan. Yritä uudelleen tai soita +358 44 931 8824.' : 'Oops! Something went wrong. Please try again or call +358 44 931 8824.');
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = currentLang === 'fi' ? 'Lähetä varauspyyntö' : 'Send Booking Request';
+                }
             });
         }
+    </script>
+    <script>
+        // Booking links such as /#book&from=Kaleva&date=2027-01-15 fill in the form. Nothing is sent until the button is pressed.
+        (function () {
+            const map = { from: 'from-address', to: 'to-address', date: 'move-date', time: 'move-time', plan: 'plan-select', student: 'student-check' };
+            function fill() {
+                if (location.hash.indexOf('#book&') !== 0) return;
+                const q = new URLSearchParams(location.hash.slice(6)); let used = false;
+                Object.keys(map).forEach(k => {
+                    const v = (q.get(k) || '').trim().slice(0, 200), el = document.getElementById(map[k]);
+                    if (!v || !el) return;
+                    if (el.tagName === 'SELECT') { if (![...el.options].some(o => o.value === v)) return; }
+                    else if (el.type === 'date' && (!/^\d{4}-\d{2}-\d{2}$/.test(v) || v < el.min || v > el.max)) return;
+                    el.value = v; used = true;
+                });
+                history.replaceState(null, '', location.pathname + location.search + '#book');
+                updateCalculatedPrices();
+                document.getElementById('prefillNote').hidden = !used;
+                const show = () => { const f = document.getElementById('bookingForm'); window.scrollTo({ top: f.getBoundingClientRect().top + window.scrollY - 110, behavior: 'instant' }); };
+                show(); setTimeout(show, 400); window.addEventListener('load', () => setTimeout(show, 100), { once: true });
+            }
+            window.addEventListener('DOMContentLoaded', () => setTimeout(fill, 0));
+            window.addEventListener('hashchange', fill);
+        })();
     </script>
 </body>
 </html>

@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muuttopalvelu Tampere alk. 100 €/h | Muuttofirma TampereMove</title>
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI assistants">
     <meta name="description" content="Muuttopalvelu Tampereella ja Pirkanmaalla. 15 m³:n auto ja kuljettaja 100 €/h, kaksi tekijää 135 €/h, kolme 155 €/h, sis. ALV. Palvelemme 24/7. Varaa netissä tai soita.">
     <link rel="canonical" href="https://tamperemove.fi/fi/">
     <link rel="alternate" hreflang="en" href="https://tamperemove.fi/">
@@ -73,11 +74,11 @@
         },
         {
           "@type": "AdministrativeArea",
-          "name": "Pirkkala"
+          "name": "Nokia"
         },
         {
           "@type": "AdministrativeArea",
-          "name": "Nokia"
+          "name": "Pirkkala"
         },
         {
           "@type": "AdministrativeArea",
@@ -85,7 +86,31 @@
         },
         {
           "@type": "AdministrativeArea",
+          "name": "Ylöjärvi"
+        },
+        {
+          "@type": "AdministrativeArea",
           "name": "Kangasala"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Valkeakoski"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Akaa"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Hämeenkyrö"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Orivesi"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Sastamala"
         }
       ],
       "makesOffer": [
@@ -145,6 +170,34 @@
         ],
         "opens": "00:00",
         "closes": "23:59"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+358449318824",
+        "url": "https://wa.me/358449318824",
+        "email": "tyozyoy@gmail.com",
+        "availableLanguage": [
+          "en",
+          "fi"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Pyydä muuttoa",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://tamperemove.fi/fi/#book&from={from}&to={to}&date={date}&time={time}&plan={plan}",
+          "inLanguage": "fi",
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "Reservation",
+          "name": "Muuttovarauspyyntö"
+        }
       }
     },
     {
@@ -152,14 +205,6 @@
       "@id": "https://tamperemove.fi/fi/#faq",
       "inLanguage": "fi",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Ovatko tavarani vakuutettuja muuton aikana?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Eivät meidän puolestamme. Meillä ei tällä hetkellä ole vastuuvakuutusta eikä muuttovakuutusta. Vastaamme silti vahingoista Suomen lain mukaisesti, ja tavaroista maksettava korvaus on yleensä enintään 20 euroa kilolta. Tarkista, kattaako oma kotivakuutuksesi muuton, ja kuljeta arvotavarat itse."
-          }
-        },
         {
           "@type": "Question",
           "name": "Milloin tuntiveloitus alkaa ja päättyy?",
@@ -190,6 +235,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Kyllä voi. Koska veloitus perustuu aikaan, voit lisätä reitille niin monta pysähdystä kuin tarvitset, esimerkiksi kierrätyskeskuksen tai varaston. Pysähdyksen voi lisätä myös kesken muuton."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mitä jos jotain vahingoittuu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Käsittelemme tavaroitasi huolellisesti. Vastuumme perustuu Suomen lakiin ja sopimusehtoihimme. Moni kotivakuutus kattaa muuton, joten oma vakuutus kannattaa tarkistaa."
           }
         }
       ]
@@ -223,7 +276,7 @@
 
     <header>
         <div class="container nav-container">
-            <a href="#" class="logo">Tampere<span>Move</span></a>
+            <a href="/fi/" class="logo">Tampere<span>Move</span></a>
             <div class="nav-right">
                 <a href="tel:+358449318824" class="btn-call-nav">📞 <span>Soita</span></a>
                 <button class="utility-btn" onclick="toggleTheme()" id="themeToggleBtn" aria-label="Vaihda teema">🌙</button>
@@ -293,7 +346,6 @@
                     <img src="../assets/office-move-tampere-university-campus-tampere.webp" width="1446" height="1088"
                          alt="TampereMoven muuttoautot toimistorakennuksen edessä Tampereella"
                          class="proof-img" loading="lazy">
-                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Kuvituskuva</figcaption>
                 </figure>
 
                 <div class="proof-text-side">
@@ -301,21 +353,13 @@
                     <span class="proof-mini-title">Koti-, asunto- ja toimistomuutot Tampereella</span>
 
                     <h3>Muuttopalvelut kotitalouksille, opiskelijoille ja yrityksille</h3>
-
-                    <p>Onnistunut muutto alkaa huolellisesta suunnittelusta ja päättyy turvalliseen lopputulokseen. Muutitpa yksiöstä, omakotitalosta tai toimistosta, TampereMove tarjoaa luotettavan ja ammattimaisen muuttopalvelun Tampereella. Kokeneet muuttajamme kuljettavat turvallisesti huonekalut, kodinkoneet, muuttolaatikot, elektroniikan sekä yritysten kalusteet ja työvälineet. Nykyaikainen kalusto ja tehokkaat työmenetelmät takaavat sujuvan muuton ilman tarpeettomia viivästyksiä. Tarjoamme luotettavat asunto-, koti-, toimisto-, yritys- ja yliopistomuutot kaikkialla Tampereella ja lähialueilla.</p>
+                    <p>Muutitpa yksiöstä, omakotitalosta tai toimistosta, TampereMove tarjoaa luotettavan ja ammattimaisen muuttopalvelun Tampereella ja lähialueilla. Suunnittelemme muuton huolellisesti kanssasi.</p>
 
                     <ul class="proof-bullets">
-                        <li><span>✔</span> Asunto-, huoneisto- ja omakotitalomuuttojen asiantuntijat Tampereella</li>
-
-                        <li><span>✔</span> Ammattimaiset toimisto-, yritys- ja yliopistomuutot</li>
-
-                        <li><span>✔</span> Muuttopalvelu yksityisasiakkaille, opiskelijoille ja yrityksille</li>
-
-                        <li><span>✔</span> Huonekalujen, elektroniikan ja arvotavaroiden turvallinen kuljetus</li>
-
-                        <li><span>✔</span> Isot 15 m³:n autot ja kunnon muuttovälineet</li>
-
-                        <li><span>✔</span> Selkeä hinnoittelu ja luotettava paikallinen asiakaspalvelu</li>
+                        <li><span>✔</span> Asunto-, koti- ja omakotitalomuuttojen asiantuntijat</li>
+                        <li><span>✔</span> Toimisto-, yritys- ja yliopistomuutot kalusteineen</li>
+                        <li><span>✔</span> Paikallinen asiakaspalvelu suomeksi ja englanniksi</li>
+                        <li><span>✔</span> Selkeä hinnoittelu ilman piilokuluja</li>
                     </ul>
 
                 </div>
@@ -328,7 +372,6 @@
                     <img src="../assets/tampere-university-office-moving-service-tampere.webp" width="1448" height="1086"
                          alt="TampereMoven muuttoautoja pysäköitynä rakennuksen pihalle Tampereella"
                          class="proof-img" loading="lazy">
-                    <figcaption style="font-size:12px;color:var(--text-muted);padding:8px 12px">Kuvituskuva</figcaption>
                 </figure>
 
                 <div class="proof-text-side">
@@ -336,21 +379,13 @@
                     <span class="proof-mini-title">Ammattitaitoiset muuttajat. Moderni kalusto. Parempi muutto.</span>
 
                     <h3>Nopeampi, turvallisempi ja huolettomampi muutto</h3>
-
-                    <p>Hyvä muutto on paljon enemmän kuin tavaroiden kuljettamista paikasta toiseen. Se vaatii huolellista suunnittelua, kokemusta ja oikeat työvälineet, jotta omaisuutesi pysyy turvassa ja muutto sujuu nopeasti. Olitpa muuttamassa asuntoon, omakotitaloon, toimistoon tai yrityksen uusiin tiloihin, TampereMove tarjoaa kokeneet muuttajat, tilavat 15 m³:n muuttoautot ja ammattimaiset muuttovälineet. Käsittelemme huolellisesti huonekalut, kodinkoneet, herkät tavarat, toimistolaitteet ja muut arvokkaat esineet jokaisessa muutossa.</p>
+                    <p>Kokeneet muuttajat, tilavat 15 m³:n muuttoautot ja kunnon muuttovälineet säästävät aikaasi ja suojaavat omaisuuttasi.</p>
 
                     <ul class="proof-bullets">
-                        <li><span>✔</span> Koti-, asunto-, toimisto- ja yritysmuutot</li>
-
-                        <li><span>✔</span> Isot 15 m³:n autot nopeisiin ja tehokkaisiin muuttoihin</li>
-
-                        <li><span>✔</span> Kokeneet muuttajat turvalliseen huonekalujen käsittelyyn</li>
-
-                        <li><span>✔</span> Huolellinen huonekalujen, kodinkoneiden, elektroniikan ja herkkien tavaroiden kuljetus</li>
-
-                        <li><span>✔</span> Nopea, luotettava ja kilpailukykyinen muuttopalvelu Tampereella</li>
-
-                        <li><span>✔</span> Joustavat aikataulut ja selkeä hinnoittelu ilman piilokuluja</li>
+                        <li><span>✔</span> Huonekalujen, kodinkoneiden ja elektroniikan turvallinen kuljetus</li>
+                        <li><span>✔</span> Herkkien ja arvokkaiden tavaroiden huolellinen käsittely</li>
+                        <li><span>✔</span> Muuttolaatikot ja toimistolaitteet samassa kuormassa</li>
+                        <li><span>✔</span> Kilpailukykyinen hinta ja joustavat aikataulut</li>
                     </ul>
 
                 </div>
@@ -377,7 +412,8 @@
                 </ul>
                 <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="selectPlanAndScroll('van')">Valitse auto + kuljettaja</button>
             </div>
-            <div class="card" style="border-color: var(--primary);">
+            <div class="card card-top" style="border-color: var(--primary);">
+                <span class="top-badge">★ Asiakkaiden valituin</span>
                 <div class="card-header">
                     <h3><span>Kuljettaja + auto + 1 muuttomies</span></h3>
                     <p>Yhteensä kaksi tekijää. Sopii useimpiin asuntoihin.</p>
@@ -418,7 +454,6 @@
                 </tbody>
             </table>
             <p>Hinnat sisältävät arvonlisäveron. Ei vähimmäisvarausaikaa: ensimmäinen tunti veloitetaan kokonaan, sen jälkeen 30 minuutin välein.</p>
-            <p style="margin-top:8px">ℹ️ Meillä ei tällä hetkellä ole vastuu- eikä muuttovakuutusta. <a href="/fi/ehdot.html#vakuutus" style="color:#16A34A;font-weight:600">Mitä se tarkoittaa sinulle</a></p>
         </section>
 
         <section class="student-banner">
@@ -430,7 +465,7 @@
                 <h4>Laske muuton hinta-arvio</h4>
                 <div class="calc-hours-display" aria-live="polite"><span id="calcHoursValue">3</span> <span>tuntia</span></div>
             </div>
-            <input type="range" min="1" max="10" value="3" class="slider-control" id="calcSlider" oninput="updateCalculatedPrices()" aria-label="Muuton arvioitu kesto tunteina">
+            <input type="range" min="1" max="4" value="3" class="slider-control" id="calcSlider" oninput="updateCalculatedPrices()" aria-label="Muuton arvioitu kesto tunteina">
             <div class="calc-title-row">
                 <h4>Muuta tuntimäärää vetämällä vihreää pistettä.</h4>
             </div>
@@ -476,31 +511,32 @@
                 <p>Kiitos! Olemme vastaanottaneet tietosi. Lähetämme sinulle tekstiviestin 15 minuutin kuluessa ja vahvistamme ajan.</p>
             </div>
 
-            <form id="bookingForm" onsubmit="event.preventDefault(); handleBookingSubmit();">
+            <form id="bookingForm" toolname="request_moving_booking" tooldescription="Send TampereMove a free, non-binding request for a move in the Tampere region, Finland. Ask the person who is moving for permission before sending. The booking is made only when TampereMove confirms it by phone." onsubmit="event.preventDefault(); handleBookingSubmit();">
+                <p id="prefillNote" hidden role="status" style="background:rgba(34,197,94,.12);border:1px solid #22C55E;border-radius:8px;padding:12px;font-size:14px;margin-bottom:16px">Täytimme osan tiedoista linkin perusteella. Tarkista ne, lisää puhelinnumerosi ja lähetä.</p>
                 <div class="form-group">
                     <label for="from-address">Lähtöosoite (mistä muutetaan?)</label>
-                    <input type="text" id="from-address" class="form-control" placeholder="Hervanta, Kaleva, Keskusta..." required>
+                    <input type="text" id="from-address" name="from" toolparamdescription="Pick-up address or district, for example &quot;Insinöörinkatu 60 A 1, Tampere&quot;" class="form-control" placeholder="Hervanta, Kaleva, Keskusta..." required>
                 </div>
 
                 <div class="form-group">
                     <label for="to-address">Määränpää (mihin muutetaan?)</label>
-                    <input type="text" id="to-address" class="form-control" placeholder="Katuosoite ja kaupunki..." required>
+                    <input type="text" id="to-address" name="to" toolparamdescription="Destination address or district" class="form-control" placeholder="Katuosoite ja kaupunki..." required>
                 </div>
 
                 <div class="form-group">
                     <label for="phone-number">Matkapuhelinnumero</label>
-                    <input type="tel" id="phone-number" class="form-control" placeholder="+358..." required>
+                    <input type="tel" id="phone-number" name="phone" toolparamdescription="Mobile number of the person who is moving, with country code. TampereMove confirms the booking on this number." autocomplete="tel" class="form-control" placeholder="+358..." required>
                     <span class="privacy-notice">🔒 Käytämme numeroa vain muuton sopimiseen. Emme tallenna sitä markkinointiin emmekä lähetä mainoksia.</span>
                 </div>
 
                 <div class="form-row-3">
                     <div class="form-group">
                         <label for="move-date">Toivottu päivä</label>
-                        <input type="date" id="move-date" class="form-control" onclick="this.showPicker();" required>
+                        <input type="date" id="move-date" name="date" toolparamdescription="Moving date, YYYY-MM-DD, from today to one year ahead" class="form-control" onclick="this.showPicker();" required>
                     </div>
                     <div class="form-group">
                         <label for="move-time">Toivottu kellonaika</label>
-                        <select id="move-time" class="form-control" required>
+                        <select id="move-time" name="time" toolparamdescription="Morning 08-12, Afternoon 12-16, Evening 16-20, Night 20-08, or Urgent for as soon as possible" class="form-control" required>
                             <option value="Morning">Aamu (08:00 - 12:00)</option>
                             <option value="Afternoon">Iltapäivä (12:00 - 16:00)</option>
                             <option value="Evening">Ilta (16:00 - 20:00)</option>
@@ -510,7 +546,7 @@
                     </div>
                     <div class="form-group">
                         <label for="plan-select">Muuttopaketti</label>
-                        <select id="plan-select" class="form-control" onchange="syncFormToCalculator()" required>
+                        <select id="plan-select" name="plan" toolparamdescription="van = 15 m3 van and a driver who helps, 100 EUR/h. helper = 2 movers, 135 EUR/h. helper2 = 3 movers, 155 EUR/h. VAT included." class="form-control" onchange="syncFormToCalculator()" required>
                             <option value="van">Kuljettaja + auto (100 €/h)</option>
                             <option value="helper">Kuljettaja + auto + 1 muuttomies (135 €/h)</option>
                             <option value="helper2">Kuljettaja + auto + 2 muuttomiestä (155 €/h)</option>
@@ -521,13 +557,13 @@
 
                 <div class="form-group" style="margin-top: 10px;">
                     <label for="student-check">Oletko opiskelija?</label>
-                    <select id="student-check" class="form-control" onchange="updateCalculatedPrices()" required>
+                    <select id="student-check" name="student" toolparamdescription="Yes only if the person has a valid student card (10 EUR off the total)" class="form-control" onchange="updateCalculatedPrices()" required>
                         <option value="No">En, normaali hinnoittelu</option>
                         <option value="Yes">Kyllä, käytän 10 € opiskelija-alennuksen</option>
                     </select>
                 </div>
 
-                <p class="privacy-notice" style="margin:14px 0">Tämä on maksuton pyyntö, ei sitova tilaus. Varaus syntyy vasta, kun vahvistamme sen kanssasi. Lähettämällä vahvistat lukeneesi <a href="/fi/ehdot.html" style="color:#16A34A">sopimusehdot</a> ja <a href="/fi/tietosuoja.html" style="color:#16A34A">tietosuojaselosteen</a>. Meillä ei tällä hetkellä ole vastuu- eikä muuttovakuutusta. <a href="/fi/ehdot.html#vakuutus" style="color:#16A34A;font-weight:600">Mitä se tarkoittaa sinulle</a></p>
+                <p class="privacy-notice" style="margin:14px 0">Tämä on maksuton pyyntö, ei sitova tilaus. Varaus syntyy vasta, kun vahvistamme sen kanssasi. Lähettämällä vahvistat lukeneesi <a href="/fi/ehdot.html" style="color:#16A34A">sopimusehdot</a> (hinnat, muutokset ja vastuu) ja <a href="/fi/tietosuoja.html" style="color:#16A34A">tietosuojaselosteen</a>. </p>
                 <button type="submit" id="submitBtn" class="btn btn-primary" style="border: none; font-size: 16px; margin-top: 10px;">Lähetä varauspyyntö</button>
             </form>
         </section>
@@ -583,15 +619,6 @@
             <p class="section-subtitle">Vastaukset yleisimpiin kysymyksiin hinnasta ja muuttopäivästä</p>
 
             <div class="faq-container">
-                <div class="faq-item">
-                    <button class="faq-trigger" onclick="toggleFaq(this)">
-                        <span>Ovatko tavarani vakuutettuja muuton aikana?</span>
-                        <span class="faq-icon">▼</span>
-                    </button>
-                    <div class="faq-content">
-                        <p>Eivät meidän puolestamme. Meillä ei tällä hetkellä ole vastuuvakuutusta eikä muuttovakuutusta. Vastaamme silti vahingoista Suomen lain mukaisesti, ja tavaroista maksettava korvaus on yleensä enintään 20 euroa kilolta. Tarkista, kattaako oma kotivakuutuksesi muuton, ja kuljeta arvotavarat itse.</p>
-                    </div>
-                </div>
 
                 <div class="faq-item">
                     <button class="faq-trigger" onclick="toggleFaq(this)">
@@ -632,6 +659,15 @@
                         <p>Kyllä voi. Koska veloitus perustuu aikaan, voit lisätä reitille niin monta pysähdystä kuin tarvitset, esimerkiksi kierrätyskeskuksen tai varaston. Pysähdyksen voi lisätä myös kesken muuton.</p>
                     </div>
                 </div>
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Mitä jos jotain vahingoittuu?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-content">
+                        <p>Käsittelemme tavaroitasi huolellisesti. Vastuumme perustuu Suomen lakiin ja <a href="/fi/ehdot.html" style="color:#16A34A">sopimusehtoihimme</a>. Moni kotivakuutus kattaa muuton, joten oma vakuutus kannattaa tarkistaa.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -653,6 +689,8 @@
                 <ul class="footer-links">
                     <li><a href="/fi/tietoa.html">Tietoa meistä</a></li>
                     <li><a href="/fi/palvelut/">Kaikki palvelut</a></li>
+                    <li><a href="/fi/vuokranantajat/">Vuokranantajat</a></li>
+                    <li><a href="/fi/oppaat/">Muutto-oppaat</a></li>
                     <li><a href="/fi/oppaat/muuton-hinta-tampere.html">Muuton hinta</a></li>
                     <li><a href="/fi/oppaat/pakulaskuri.html">Pakulaskuri</a></li>
                     <li><a href="/fi/oppaat/muuttolista.html">Muuttolista</a></li>
@@ -666,7 +704,7 @@
             <h4> &copy; 2026 TampereMove on <a class="footer-copyright-link" href="https://tyozy.com/">Tyozyn</a> muuttopalvelu<br> (Y-tunnus 3549202-5)</h4>
             <h4>Asuntomuutot, huonekalukuljetukset ja muuttoapu Tampereella, Pirkanmaalla ja lähikunnissa.</h4>
 
-            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/ehdot.html">Sopimusehdot</a><br><br>
+            <a class="footer-copyright-link" href="/fi/tietosuoja.html">Tietosuojaseloste</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/ehdot.html">Sopimusehdot</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/sivukartta.html">Sivukartta</a> &nbsp;·&nbsp; <a class="footer-copyright-link" href="/fi/tekoalyavustajat.html">Tekoälyavustajat</a><br><br>
 
             <a class="footer-copyright-link" href="tel:+358449318824">+358 44 931 8824</a><br>
 
@@ -850,23 +888,76 @@
                 student: document.getElementById('student-check').value
             };
 
-            fetch(GOOGLE_SCRIPT_URL, {
+            // 1) Google Sheets, exactly as before
+            const toSheet = fetch(GOOGLE_SCRIPT_URL, {
                 method: 'POST',
                 mode: 'no-cors',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(payload)
-            })
-            .then(() => {
-                bookingForm.style.display = 'none';
-                successPanel.style.display = 'block';
-                document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
-            })
-            .catch(err => {
-                console.error("Booking Error: ", err);
-                alert(currentLang === 'fi' ? 'Hups! Jotain meni vikaan. Yritä uudelleen.' : 'Oops! Something went wrong. Please try again.');
-                submitBtn.disabled = false;
+            });
+
+            // 2) Email through Web3Forms (the access key is public by design)
+            const label = id => { const el = document.getElementById(id); return el.options[el.selectedIndex].text; };
+            const stop = new AbortController();
+            const timer = setTimeout(() => stop.abort(), 10000);
+            const toEmail = fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                signal: stop.signal,
+                body: JSON.stringify({
+                    access_key: '53dd153d-84ed-4f9c-b76b-e821b7b8c377',
+                    subject: 'New move: ' + payload.fromAddress + ' → ' + payload.toAddress + ', ' + payload.moveDate,
+                    from_name: 'TampereMove booking form',
+                    'Phone': payload.phoneNumber,
+                    'From': payload.fromAddress,
+                    'To': payload.toAddress,
+                    'Date': payload.moveDate,
+                    'Time': label('move-time'),
+                    'Plan': label('plan-select'),
+                    'Student': payload.student,
+                    'Page language': currentLang === 'fi' ? 'Finnish' : 'English'
+                })
+            }).then(r => r.json()).then(r => { if (!r.success) throw new Error(r.message || 'Web3Forms error'); })
+              .finally(() => clearTimeout(timer));
+
+            // One failing channel must never lose a booking: the request counts as sent if either one worked
+            Promise.allSettled([toSheet, toEmail]).then(results => {
+                results.forEach(r => { if (r.status === 'rejected') console.error('Booking channel error: ', r.reason); });
+                if (results.some(r => r.status === 'fulfilled')) {
+                    bookingForm.style.display = 'none';
+                    successPanel.style.display = 'block';
+                    document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    alert(currentLang === 'fi' ? 'Hups! Jotain meni vikaan. Yritä uudelleen tai soita +358 44 931 8824.' : 'Oops! Something went wrong. Please try again or call +358 44 931 8824.');
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = currentLang === 'fi' ? 'Lähetä varauspyyntö' : 'Send Booking Request';
+                }
             });
         }
+    </script>
+    <script>
+        // Booking links such as /#book&from=Kaleva&date=2027-01-15 fill in the form. Nothing is sent until the button is pressed.
+        (function () {
+            const map = { from: 'from-address', to: 'to-address', date: 'move-date', time: 'move-time', plan: 'plan-select', student: 'student-check' };
+            function fill() {
+                if (location.hash.indexOf('#book&') !== 0) return;
+                const q = new URLSearchParams(location.hash.slice(6)); let used = false;
+                Object.keys(map).forEach(k => {
+                    const v = (q.get(k) || '').trim().slice(0, 200), el = document.getElementById(map[k]);
+                    if (!v || !el) return;
+                    if (el.tagName === 'SELECT') { if (![...el.options].some(o => o.value === v)) return; }
+                    else if (el.type === 'date' && (!/^\d{4}-\d{2}-\d{2}$/.test(v) || v < el.min || v > el.max)) return;
+                    el.value = v; used = true;
+                });
+                history.replaceState(null, '', location.pathname + location.search + '#book');
+                updateCalculatedPrices();
+                document.getElementById('prefillNote').hidden = !used;
+                const show = () => { const f = document.getElementById('bookingForm'); window.scrollTo({ top: f.getBoundingClientRect().top + window.scrollY - 110, behavior: 'instant' }); };
+                show(); setTimeout(show, 400); window.addEventListener('load', () => setTimeout(show, 100), { once: true });
+            }
+            window.addEventListener('DOMContentLoaded', () => setTimeout(fill, 0));
+            window.addEventListener('hashchange', fill);
+        })();
     </script>
 </body>
 </html>

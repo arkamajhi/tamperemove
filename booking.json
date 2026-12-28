@@ -1,0 +1,100 @@
+{
+  "name": "TampereMove",
+  "description": "Moving service in Tampere, Finland. Requests are free and non-binding. A booking exists only after TampereMove confirms it with the customer.",
+  "updated": "2026-12-28",
+  "documentation": "https://tamperemove.fi/ai-assistants.html",
+  "contact": {
+    "phone": "+358449318824",
+    "whatsapp": "https://wa.me/358449318824",
+    "email": "tyozyoy@gmail.com",
+    "hours": "24/7",
+    "languages": [
+      "en",
+      "fi"
+    ]
+  },
+  "pricing": {
+    "currency": "EUR",
+    "vat_included": true,
+    "van_m3": 15,
+    "plans": {
+      "van": {
+        "per_hour": 100,
+        "crew": "driver who helps to carry"
+      },
+      "helper": {
+        "per_hour": 135,
+        "crew": "2 movers"
+      },
+      "helper2": {
+        "per_hour": 155,
+        "crew": "3 movers"
+      }
+    },
+    "minimum": "first hour billed in full, then every 30 minutes",
+    "student_discount": 10,
+    "surcharges": "none for nights, holidays, weekends or stairs"
+  },
+  "insurance": "No liability or moving insurance at present. See https://tamperemove.fi/terms.html#insurance",
+  "booking_link": {
+    "template_en": "https://tamperemove.fi/#book&from={from}&to={to}&date={date}&time={time}&plan={plan}&student={student}",
+    "template_fi": "https://tamperemove.fi/fi/#book&from={from}&to={to}&date={date}&time={time}&plan={plan}&student={student}",
+    "encoding": "percent-encode every value",
+    "note": "Opens the form with details filled in. A person adds the phone number and sends it. Do not put a phone number in the link."
+  },
+  "fields": {
+    "type": "object",
+    "required": [
+      "from",
+      "to",
+      "date",
+      "time",
+      "plan",
+      "student",
+      "phone"
+    ],
+    "properties": {
+      "from": {
+        "type": "string"
+      },
+      "to": {
+        "type": "string"
+      },
+      "date": {
+        "type": "string",
+        "format": "date"
+      },
+      "time": {
+        "enum": [
+          "Morning",
+          "Afternoon",
+          "Evening",
+          "Night",
+          "Urgent"
+        ]
+      },
+      "plan": {
+        "enum": [
+          "van",
+          "helper",
+          "helper2"
+        ]
+      },
+      "student": {
+        "enum": [
+          "Yes",
+          "No"
+        ]
+      },
+      "phone": {
+        "type": "string",
+        "description": "typed in the form, never in a link"
+      }
+    }
+  },
+  "rules": [
+    "Get the customer's permission before sending",
+    "No test bookings",
+    "Do not call a time confirmed before TampereMove has confirmed it"
+  ]
+}

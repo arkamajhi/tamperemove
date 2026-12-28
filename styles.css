@@ -1080,3 +1080,11 @@ a.svc .prop-text p { max-width: none; margin: 0; }
 .call-option-block .phone-link { white-space: nowrap; font-size: clamp(21px, 6vw, 28px); }
 @media (max-width: 600px) { .price-table th, .price-table td { padding: 11px 3px; font-size: 12.5px; } .contact-buttons { flex-direction: column; align-items: center; } .contact-buttons .btn { flex: none; width: 100%; max-width: none; } }
 .no-list li::before { content: "✕"; color: #DC2626; font-weight: 800; }
+.page .chips { margin-bottom: 8px; }
+.page main li a { color: var(--primary); }
+[data-theme="light"].page main li a, [data-theme="light"] .page main li a { color: #15803D; }
+.card-top { position: relative; border-width: 2px; }
+.top-badge { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); background: #15803D; color: #fff; font-size: 13px; font-weight: 800; padding: 6px 14px; border-radius: 20px; white-space: nowrap; }
+.page code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: .92em; overflow-wrap: anywhere; }
+.page td code { overflow-wrap: normal; }
+.page main > ul:not(.service-list) { padding-left: 20px; line-height: 1.9; }

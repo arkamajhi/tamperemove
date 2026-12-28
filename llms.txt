@@ -1,0 +1,221 @@
+# TampereMove
+
+> Moving service in Tampere, Finland, run by Tyozy (Business ID 3549202-5). 15 m³ vans with a driver or movers from €100 an hour including VAT, 24/7, in English and Finnish.
+
+## Key facts
+
+- Prices incl. VAT: van and driver who helps €100/h, 2 movers €135/h, 3 movers €155/h
+- No minimum booking: the first hour is billed in full, then every 30 minutes
+- No extra charge for nights, holidays, weekends or stairs. Students: €10 off the total with a valid student card
+- Area: all of Tampere and nearby towns. Longer routes in Finland for a fixed price agreed in advance
+- Phone and WhatsApp: +358 44 931 8824 (24/7). Email: tyozyoy@gmail.com
+- Insurance: TampereMove is responsible for damage as Finnish law says and has no separate liability or moving insurance at the moment. Details: https://tamperemove.fi/terms.html#insurance
+- Not transported: waste, petrol, gas bottles and other hazardous material
+
+## How to book for someone
+
+1. Ask for pick-up, destination, date, time of day, amount of things, and permission to send the details.
+2. Give the person this link with the details filled in (percent-encode the values): https://tamperemove.fi/#book&from=FROM&to=TO&date=YYYY-MM-DD&time=TIME&plan=PLAN&student=No
+   TIME: Morning, Afternoon, Evening, Night, Urgent. PLAN: van, helper (2 movers), helper2 (3 movers).
+3. The person checks the form, adds a phone number and sends it. Do not put phone numbers in links.
+4. The request is free and not binding. It becomes a booking only when TampereMove confirms it. For urgent moves, call or use WhatsApp: https://wa.me/358449318824
+
+- [Full guide for assistants](https://tamperemove.fi/ai-assistants.html)
+- [Machine-readable booking details](https://tamperemove.fi/booking.json)
+- [All pages as text](https://tamperemove.fi/llms-full.txt)
+
+## Start here
+
+- [Straightforward Moving Services in Tampere with Flat Fees](https://tamperemove.fi/): Affordable, reliable moving services in Tampere and Pirkanmaa. Professional driver, van, and lifting help. Fixed rates from €100/h incl. VAT, available 24/7. No hidden fees. Book online or call us directly!
+- [About TampereMove](https://tamperemove.fi/about.html): TampereMove is a local moving service in Tampere, operated by Tyozy (Business ID 3549202-5). Learn about our mission and how we work.
+- [Privacy Policy](https://tamperemove.fi/privacy-policy.html): How TampereMove (Tyozy) handles personal data: purposes, legal bases, storage times, recipients and your rights.
+- [Terms and Conditions](https://tamperemove.fi/terms.html): Terms for moving, transport and cleaning: prices, cancellation, liability, insurance status, damage claims and withdrawal.
+- [Book a move with an AI assistant](https://tamperemove.fi/ai-assistants.html): How ChatGPT, Claude, Gemini and other assistants can request a move in Tampere: a ready-made booking link, form fields, prices and rules.
+- [Site map](https://tamperemove.fi/sitemap.html): List of every page: services, areas, housing companies, routes and guides.
+
+## Services
+
+- [Emergency and same-day moving in Tampere](https://tamperemove.fi/services/emergency-moving.html): Need a van now? Emergency and same-day moving in Tampere, 24 hours a day, 7 days a week. From €100/h including VAT, no night surcharge.
+- [Van and driver in Tampere](https://tamperemove.fi/services/van-and-driver.html): Hire a large 15 m³ van with a driver in Tampere for €100/h including VAT. The driver helps you load and carry. Available 24/7, blankets and straps included.
+- [Movers and van in Tampere](https://tamperemove.fi/services/two-person-crew-and-van.html): Two movers and a 15 m³ van for €135/h or three movers for €155/h, including VAT. We carry furniture and boxes, stairs at no extra charge.
+- [Student moving in Tampere](https://tamperemove.fi/services/student-moving.html): Student moves in Tampere from €100/h including VAT, with €10 off when you show your student card. Hervanta, Kaleva, Kauppi and the city centre.
+- [Furniture and second-hand pickup in Tampere](https://tamperemove.fi/services/furniture-transport.html): Bought a sofa on Tori or a wardrobe at a store? We pick it up and bring it home in Tampere from €100/h including VAT, stairs included.
+- [Office moving in Tampere](https://tamperemove.fi/services/office-moving.html): Office and business moves in Tampere. Desks, monitors, archives and meeting rooms moved in the evening or at the weekend with no surcharge.
+- [Long-distance moving](https://tamperemove.fi/services/long-distance-moving.html): Moving out of Tampere, or into it? Long-distance moves to Helsinki, Turku, Jyväskylä and the rest of Finland. Ask for a fixed price.
+- [Move-out cleaning in Tampere](https://tamperemove.fi/services/move-out-cleaning.html): Move-out cleaning in Tampere for rental flats and student housing. Oven, floor drain, vents and windows. Fixed price agreed in advance.
+- [Move-in cleaning in Tampere](https://tamperemove.fi/services/move-in-cleaning.html): Move-in cleaning in Tampere before your furniture arrives. Cupboards, bathroom, floors and surfaces cleaned while the rooms are still empty.
+- [Regular home cleaning in Tampere](https://tamperemove.fi/services/regular-home-cleaning.html): Regular home cleaning in Tampere: weekly, fortnightly or monthly. Kitchen, bathroom, dusting and floors. Ask for a price for your home.
+- [Furniture assembly in Tampere](https://tamperemove.fi/services/furniture-assembly.html): Furniture assembly in Tampere. Beds, wardrobes, desks and shelves put together, or taken apart before your move and rebuilt after it.
+- [Temporary storage and transport in Tampere](https://tamperemove.fi/services/temporary-storage.html): Old lease ends on Friday, the new one starts in two weeks? We pick up your things, take them to storage and deliver them on move-in day.
+- [Donation pickup for usable furniture in Tampere](https://tamperemove.fi/services/eco-pickup-and-donation.html): Too much stuff before a move? We take your clean, usable furniture and boxes to a reuse centre or charity shop you choose. From €100/h including VAT.
+- [Fridge stocking in Tampere](https://tamperemove.fi/services/fridge-stocking.html): Arrive in Tampere to a full fridge. We shop your list and stock the kitchen before you move in. Handy for exchange students and late arrivals.
+- [Home tech setup in Tampere](https://tamperemove.fi/services/tech-setup.html): Home tech setup in Tampere after your move: router, Wi-Fi, TV, streaming apps and printer connected and tested.
+- [All services](https://tamperemove.fi/services/): Vans, movers, student and office moves, cleaning, furniture assembly, storage transport and donation pickups in the Tampere region.
+
+## Areas
+
+- [Moving services in Hervanta](https://tamperemove.fi/areas/hervanta.html): Moving in Hervanta, Tampere: student flats, family homes and TOAS, POAS, Lumo and SATO buildings. Van and driver from €100/h including VAT.
+- [Moving services in Kaleva](https://tamperemove.fi/areas/kaleva.html): Moving in Kaleva, Tampere: older blocks without lifts, new flats and student homes. Van and driver from €100/h including VAT, stairs included.
+- [Moving services in Vuores](https://tamperemove.fi/areas/vuores.html): Moving in Vuores, Tampere: new flats, row houses and family homes. 15 m³ van and movers from €100/h including VAT, evenings and weekends too.
+- [Moving in the city centre](https://tamperemove.fi/areas/city-centre.html): One-way streets, tram tracks and inner courtyards: moving in Tampere city centre from €100/h including VAT. No charge for stairs.
+- [Moving in Tammela](https://tamperemove.fi/areas/tammela.html): Moving in Tammela, Tampere from €100/h including VAT. Apartment moves near the market square and stadium, stairs at no extra charge.
+- [Moving in Pispala](https://tamperemove.fi/areas/pispala.html): Moving in Pispala, Tampere: steep lanes, wooden houses and long stairs. Van and movers from €100/h including VAT, stairs included.
+- [Moving in Härmälä](https://tamperemove.fi/areas/harmala.html): Moving in Härmälä and Härmälänranta, Tampere from €100/h including VAT. Older houses and new lakeside flats, same hourly price.
+- [Moving in Lielahti](https://tamperemove.fi/areas/lielahti.html): Moving in Lielahti, Niemenranta and Lentävänniemi from €100/h including VAT. New lakeside flats and family homes in north-west Tampere.
+- [Moving in Tesoma](https://tamperemove.fi/areas/tesoma.html): Moving in Tesoma and western Tampere from €100/h including VAT. Apartment moves with no extra charge for stairs, evenings or weekends.
+- [Moving in Kaukajärvi](https://tamperemove.fi/areas/kaukajarvi.html): Moving in Kaukajärvi and Annala, Tampere from €100/h including VAT. Apartment and row-house moves by the lake, stairs included.
+- [Moving in Linnainmaa](https://tamperemove.fi/areas/linnainmaa.html): Moving in Linnainmaa and eastern Tampere from €100/h including VAT. Row houses, detached homes and flats, evenings at no extra cost.
+- [Moving in Nokia](https://tamperemove.fi/areas/nokia.html): Moving in Nokia, Finland, or between Nokia and Tampere from €100/h including VAT. Apartments and houses, no weekend surcharge.
+- [Moving in Pirkkala](https://tamperemove.fi/areas/pirkkala.html): Moving in Pirkkala or between Pirkkala and Tampere from €100/h including VAT. Partola, Naistenmatka and Toivio, evenings included.
+- [Moving in Lempäälä](https://tamperemove.fi/areas/lempaala.html): Moving in Lempäälä, Sääksjärvi and Kulju or to and from Tampere from €100/h including VAT. Houses, row houses and flats.
+- [Moving in Ylöjärvi](https://tamperemove.fi/areas/ylojarvi.html): Moving in Ylöjärvi, Soppeenmäki, Vuorentausta and Siivikkala or to and from Tampere from €100/h including VAT.
+- [Moving in Kangasala](https://tamperemove.fi/areas/kangasala.html): Moving in Kangasala, Vatiala and Suorama or to and from Tampere from €100/h including VAT. Houses, row houses and flats.
+- [Moving in Hatanpää](https://tamperemove.fi/areas/hatanpaa.html): Moving in Hatanpää, Tampere from €100/h including VAT. Offices, new flats and older blocks between the centre and Lake Pyhäjärvi.
+- [Moving in Kissanmaa](https://tamperemove.fi/areas/kissanmaa.html): Moving in Kissanmaa, Tampere from €100/h including VAT. Close to TAMK and the university hospital, stairs at no extra charge.
+- [Moving in Kauppi and Petsamo](https://tamperemove.fi/areas/kauppi.html): Moving in Kauppi and Petsamo, Tampere from €100/h including VAT. Student homes, hospital staff flats and wooden houses.
+- [Moving in Amuri](https://tamperemove.fi/areas/amuri.html): Moving in Amuri, Tampere from €100/h including VAT. High-rise flats next to the centre, no extra charge for floors or weekends.
+- [Moving in Pyynikki](https://tamperemove.fi/areas/pyynikki.html): Moving in Pyynikki, Tampere from €100/h including VAT. Stone houses, high ceilings and narrow stairwells handled with care.
+- [Moving in Ratina](https://tamperemove.fi/areas/ratina.html): Moving in Ratina, Tampere from €100/h including VAT. Flats by the stadium and shopping centre, day or night.
+- [Moving in Koivistonkylä](https://tamperemove.fi/areas/koivistonkyla.html): Moving in Koivistonkylä and Nekala, Tampere from €100/h including VAT. Houses, row houses and flats in southern Tampere.
+- [Moving in Messukylä](https://tamperemove.fi/areas/messukyla.html): Moving in Messukylä, Tampere from €100/h including VAT. Family homes, student housing and row houses in eastern Tampere.
+- [Moving in Peltolammi and Multisilta](https://tamperemove.fi/areas/peltolammi.html): Moving in Peltolammi and Multisilta, Tampere from €100/h including VAT. Flats and student homes in the south, no weekend surcharge.
+- [Moving in Hallila](https://tamperemove.fi/areas/hallila.html): Moving in Hallila, Tampere from €100/h including VAT. Between Hervanta and the centre, for students, families and first homes.
+- [Moving in Valkeakoski](https://tamperemove.fi/areas/valkeakoski.html): Moving in Valkeakoski or between Valkeakoski and Tampere, about 35 km. 15 m³ van from €100/h including VAT, or a fixed price.
+- [Moving in Akaa](https://tamperemove.fi/areas/akaa.html): Moving in Akaa: Toijala, Viiala and Kylmäkoski, or to and from Tampere. 15 m³ van from €100/h including VAT, or a fixed price.
+- [Moving in Hämeenkyrö](https://tamperemove.fi/areas/hameenkyro.html): Moving in Hämeenkyrö or to and from Tampere, about 40 km. Houses, farms and flats with a 15 m³ van. Fixed price on request.
+- [Moving in Orivesi](https://tamperemove.fi/areas/orivesi.html): Moving in Orivesi or between Orivesi and Tampere, about 40 km. 15 m³ van from €100/h including VAT, or a fixed price.
+- [Moving in Sastamala](https://tamperemove.fi/areas/sastamala.html): Moving in Sastamala and Vammala or to and from Tampere, about 55 km. 15 m³ van with a driver or movers. Ask for a fixed price.
+- [Where we move](https://tamperemove.fi/areas/): Local moving tips and prices for Tampere districts, Nokia, Pirkkala, Lempäälä, Ylöjärvi and Kangasala.
+
+## Buildings in Hervanta
+
+- [Moving out of a Lumo home](https://tamperemove.fi/areas/hervanta/lumo.html): Lumo: keys, inspection, final cleaning and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving out of a SATO home](https://tamperemove.fi/areas/hervanta/sato.html): SATO: keys, inspection, final cleaning and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving to or from Mikontalo](https://tamperemove.fi/areas/hervanta/mikontalo.html): Mikontalo: address, storage, lift and moving-day tips and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving to or from Paawola](https://tamperemove.fi/areas/hervanta/paawola.html): Paawola: address, storage, lift and moving-day tips and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving to or from Tuulanhovi](https://tamperemove.fi/areas/hervanta/tuulanhovi.html): Tuulanhovi: address, storage, lift and moving-day tips and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving to or from Veikkola](https://tamperemove.fi/areas/hervanta/veikkola.html): Veikkola: address, storage, lift and moving-day tips and moving help in Tampere from €100/h including VAT. €10 off for students.
+- [Moving to or from Wäinölä](https://tamperemove.fi/areas/hervanta/wainola.html): Wäinölä: address, storage, lift and moving-day tips and moving help in Tampere from €100/h including VAT. €10 off for students.
+
+## Housing companies
+
+- [Moving to or from a TOAS home](https://tamperemove.fi/housing/toas.html): Moving help for TOAS tenants in Tampere: moving day, inspection, keys and van prices from €100/h including VAT. €10 off for students.
+- [Moving to TOAS Hippos](https://tamperemove.fi/housing/toas-hippos.html): Moving to or from TOAS Hippos on Uimalankatu 1–5 in Kaleva? Van and driver from €100/h including VAT, €10 off for students.
+- [Moving to or from TOAS Lapinkaari](https://tamperemove.fi/housing/toas-lapinkaari.html): Lapinkaari 1, Tampere: moving help for exchange students. Airport and station arrivals, storage transport and moving out, day or night.
+- [Moving to TOAS Domus in Kaleva](https://tamperemove.fi/housing/toas-domus.html): Uusi Domus on Pellervonkatu and Vanha Domus on Väinämöisenkatu: moving help in Kaleva from €100/h including VAT, stairs included.
+- [Moving to or from a POAS home](https://tamperemove.fi/housing/poas.html): Moving help for POAS tenants in Tampere: pre-inspection, cleaning, keys and a 15 m³ van from €100/h including VAT.
+- [Moving to or from a VTS or TVA home](https://tamperemove.fi/housing/vts-kodit.html): Moving help for VTS-kodit and TVA tenants in Tampere: key return, dishwasher, cleaning and movers from €100/h including VAT.
+- [Moving from a TA or M2-Kodit home](https://tamperemove.fi/housing/ta-and-m2-kodit.html): Moving out of a TA right-of-occupancy or M2-Kodit rental home in Tampere? Checklist for keys, inspection and cleaning, plus movers.
+- [Moving by housing company](https://tamperemove.fi/housing/): Moving tips for tenants of TOAS, POAS, VTS-kodit, TVA, TA, M2-Kodit, Lumo and SATO in Tampere: keys, cleaning and moving day.
+
+## Routes
+
+- [Moving between Tampere and Helsinki](https://tamperemove.fi/routes/tampere-helsinki.html): Moving from Tampere to Helsinki or back, about 180 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+- [Moving between Tampere and Turku](https://tamperemove.fi/routes/tampere-turku.html): Moving from Tampere to Turku or back, about 165 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+- [Moving between Tampere and Jyväskylä](https://tamperemove.fi/routes/tampere-jyvaskyla.html): Moving from Tampere to Jyväskylä or back, about 150 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+- [Moving between Tampere and Hämeenlinna](https://tamperemove.fi/routes/tampere-hameenlinna.html): Moving from Tampere to Hämeenlinna or back, about 80 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+- [Moving between Tampere and Pori](https://tamperemove.fi/routes/tampere-pori.html): Moving from Tampere to Pori or back, about 115 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+- [Moving between Tampere and Lahti](https://tamperemove.fi/routes/tampere-lahti.html): Moving from Tampere to Lahti or back, about 130 km. 15 m³ van with a driver, two or three movers. Fixed price agreed in advance.
+
+## Guides and tools
+
+- [What does a move cost in Tampere?](https://tamperemove.fi/guides/moving-cost-tampere.html): What does a move cost in Tampere? Totals for 1 to 5 hours with a van and driver, two movers or three, VAT included, and tips to bring the price down.
+- [Will it fit? Van size calculator](https://tamperemove.fi/guides/van-size-calculator.html): Tap your furniture into the van and see whether it fits our 15 m³ van or needs two loads. Free moving volume calculator.
+- [Moving checklist](https://tamperemove.fi/guides/moving-checklist.html): A practical moving checklist for Finland, from notice period to moving notification and key handover. Interactive and printable.
+- [Moving out of a rental home in Finland](https://tamperemove.fi/guides/moving-out-of-a-rental-finland.html): New rental rules since 1 October 2026: moving day, deposit return in 14 days and one month notice. A clear guide with a checklist.
+- [How to pack for a move](https://tamperemove.fi/guides/how-to-pack-for-a-move.html): Pack faster and break less: box weights, dishes, books, clothes and screens, plus the mistakes that make a move longer and dearer.
+- [Moving in winter](https://tamperemove.fi/guides/winter-moving.html): Moving in snow and frost in Tampere: sand, plants, electronics, washing machines and daylight. Same hourly price all winter.
+- [Moving to Tampere: your first two weeks](https://tamperemove.fi/guides/moving-to-tampere.html): New in Tampere? Where to look for a home, how to register your address, get furniture and find your way. A practical guide in English.
+- [Moving a studio apartment](https://tamperemove.fi/guides/studio-apartment-move.html): What fits in a 15 m³ van, how to prepare, and what a studio move costs with one, two or three movers. Example totals including VAT.
+- [Moving a washing machine](https://tamperemove.fi/guides/washing-machine-transport.html): How to disconnect, drain and secure a washing machine before moving it, and what transport costs in Tampere including VAT.
+- [Will the sofa fit?](https://tamperemove.fi/guides/will-the-sofa-fit.html): Measure before you buy: how to check a sofa against your door, stairwell and lift, and what to do if it does not fit.
+- [Moving guides and tools](https://tamperemove.fi/guides/): Free moving guides: rental rules, packing, winter moves, prices, van calculator and checklist.
+
+## Optional: pages in Finnish
+
+- [Muuttopalvelu Tampereella kiinteällä tuntihinnalla](https://tamperemove.fi/fi/)
+- [Tietoa TampereMovesta](https://tamperemove.fi/fi/tietoa.html)
+- [Tietosuojaseloste](https://tamperemove.fi/fi/tietosuoja.html)
+- [Muuttopalvelu Hervannassa](https://tamperemove.fi/fi/alueet/hervanta.html)
+- [Muuttopalvelu Kalevassa](https://tamperemove.fi/fi/alueet/kaleva.html)
+- [Muuttopalvelu Vuoreksessa](https://tamperemove.fi/fi/alueet/vuores.html)
+- [Muutto Lumo-asunnosta](https://tamperemove.fi/fi/alueet/hervanta/lumo.html)
+- [Muutto SATO-asunnosta](https://tamperemove.fi/fi/alueet/hervanta/sato.html)
+- [Muutto: Mikontalo, Hervanta](https://tamperemove.fi/fi/alueet/hervanta/mikontalo.html)
+- [Muutto: Paawola, Hervanta](https://tamperemove.fi/fi/alueet/hervanta/paawola.html)
+- [Muutto: Tuulanhovi, Hervanta](https://tamperemove.fi/fi/alueet/hervanta/tuulanhovi.html)
+- [Muutto: Veikkola, Hervanta](https://tamperemove.fi/fi/alueet/hervanta/veikkola.html)
+- [Muutto: Wäinölä, Hervanta](https://tamperemove.fi/fi/alueet/hervanta/wainola.html)
+- [Pikamuutto ja hätämuutto Tampereella](https://tamperemove.fi/fi/palvelut/pikamuutto.html)
+- [Pakettiauto ja kuljettaja Tampereella](https://tamperemove.fi/fi/palvelut/pakettiauto-ja-kuljettaja.html)
+- [Muuttomiehet ja pakettiauto Tampereella](https://tamperemove.fi/fi/palvelut/muuttomies-ja-pakettiauto.html)
+- [Opiskelijamuutto Tampereella](https://tamperemove.fi/fi/palvelut/opiskelijamuutto.html)
+- [Huonekalukuljetus Tampereella](https://tamperemove.fi/fi/palvelut/huonekalukuljetus.html)
+- [Toimistomuutto Tampereella](https://tamperemove.fi/fi/palvelut/toimistomuutto.html)
+- [Kaukomuutto](https://tamperemove.fi/fi/palvelut/kaukomuutto.html)
+- [Muuttosiivous Tampereella](https://tamperemove.fi/fi/palvelut/muuttosiivous.html)
+- [Sisäänmuuttosiivous Tampereella](https://tamperemove.fi/fi/palvelut/sisaanmuuttosiivous.html)
+- [Kotisiivous Tampereella](https://tamperemove.fi/fi/palvelut/kotisiivous.html)
+- [Huonekalujen kokoaminen Tampereella](https://tamperemove.fi/fi/palvelut/huonekalujen-kokoaminen.html)
+- [Väliaikainen varastointi Tampereella](https://tamperemove.fi/fi/palvelut/valiaikainen-varastointi.html)
+- [Lahjoitusnouto käyttökelpoisille tavaroille Tampereella](https://tamperemove.fi/fi/palvelut/kierratys-ja-lahjoitusnouto.html)
+- [Jääkaapin täydennys Tampereella](https://tamperemove.fi/fi/palvelut/jaakaapin-taydennys.html)
+- [Tekninen asennusapu Tampereella](https://tamperemove.fi/fi/palvelut/tekninen-asennusapu.html)
+- [Kaikki palvelut](https://tamperemove.fi/fi/palvelut/)
+- [Muuttopalvelu Tampereen keskustassa](https://tamperemove.fi/fi/alueet/keskusta.html)
+- [Muuttopalvelu Tammelassa](https://tamperemove.fi/fi/alueet/tammela.html)
+- [Muuttopalvelu Pispalassa](https://tamperemove.fi/fi/alueet/pispala.html)
+- [Muuttopalvelu Härmälässä](https://tamperemove.fi/fi/alueet/harmala.html)
+- [Muuttopalvelu Lielahdessa](https://tamperemove.fi/fi/alueet/lielahti.html)
+- [Muuttopalvelu Tesomalla](https://tamperemove.fi/fi/alueet/tesoma.html)
+- [Muuttopalvelu Kaukajärvellä](https://tamperemove.fi/fi/alueet/kaukajarvi.html)
+- [Muuttopalvelu Linnainmaalla](https://tamperemove.fi/fi/alueet/linnainmaa.html)
+- [Muuttopalvelu Nokialla](https://tamperemove.fi/fi/alueet/nokia.html)
+- [Muuttopalvelu Pirkkalassa](https://tamperemove.fi/fi/alueet/pirkkala.html)
+- [Muuttopalvelu Lempäälässä](https://tamperemove.fi/fi/alueet/lempaala.html)
+- [Muuttopalvelu Ylöjärvellä](https://tamperemove.fi/fi/alueet/ylojarvi.html)
+- [Muuttopalvelu Kangasalla](https://tamperemove.fi/fi/alueet/kangasala.html)
+- [Muuttopalvelu Hatanpäällä](https://tamperemove.fi/fi/alueet/hatanpaa.html)
+- [Muuttopalvelu Kissanmaalla](https://tamperemove.fi/fi/alueet/kissanmaa.html)
+- [Muuttopalvelu Kaupissa ja Petsamossa](https://tamperemove.fi/fi/alueet/kauppi.html)
+- [Muuttopalvelu Amurissa](https://tamperemove.fi/fi/alueet/amuri.html)
+- [Muuttopalvelu Pyynikillä](https://tamperemove.fi/fi/alueet/pyynikki.html)
+- [Muuttopalvelu Ratinassa](https://tamperemove.fi/fi/alueet/ratina.html)
+- [Muuttopalvelu Koivistonkylässä](https://tamperemove.fi/fi/alueet/koivistonkyla.html)
+- [Muuttopalvelu Messukylässä](https://tamperemove.fi/fi/alueet/messukyla.html)
+- [Muuttopalvelu Peltolammilla ja Multisillassa](https://tamperemove.fi/fi/alueet/peltolammi.html)
+- [Muuttopalvelu Hallilassa](https://tamperemove.fi/fi/alueet/hallila.html)
+- [Muuttopalvelu Valkeakoskella](https://tamperemove.fi/fi/alueet/valkeakoski.html)
+- [Muuttopalvelu Akaassa](https://tamperemove.fi/fi/alueet/akaa.html)
+- [Muuttopalvelu Hämeenkyrössä](https://tamperemove.fi/fi/alueet/hameenkyro.html)
+- [Muuttopalvelu Orivedellä](https://tamperemove.fi/fi/alueet/orivesi.html)
+- [Muuttopalvelu Sastamalassa](https://tamperemove.fi/fi/alueet/sastamala.html)
+- [Palvelualueet](https://tamperemove.fi/fi/alueet/)
+- [Mitä muutto maksaa Tampereella?](https://tamperemove.fi/fi/oppaat/muuton-hinta-tampere.html)
+- [Mahtuuko pakuun? Pakulaskuri](https://tamperemove.fi/fi/oppaat/pakulaskuri.html)
+- [Muuttolista](https://tamperemove.fi/fi/oppaat/muuttolista.html)
+- [Muutto TOASin asuntoon tai pois](https://tamperemove.fi/fi/vuokranantajat/toas.html)
+- [Muutto TOAS Hippokseen](https://tamperemove.fi/fi/vuokranantajat/toas-hippos.html)
+- [Muutto TOAS Lapinkaareen tai pois](https://tamperemove.fi/fi/vuokranantajat/toas-lapinkaari.html)
+- [Muutto TOAS Domukseen Kalevassa](https://tamperemove.fi/fi/vuokranantajat/toas-domus.html)
+- [Muutto POASin asuntoon tai pois](https://tamperemove.fi/fi/vuokranantajat/poas.html)
+- [Muutto VTS-kotiin, TVA:lle tai pois](https://tamperemove.fi/fi/vuokranantajat/vts-kodit.html)
+- [Muutto TA:n tai M2-Kotien asunnosta](https://tamperemove.fi/fi/vuokranantajat/ta-ja-m2-kodit.html)
+- [Muutto Tampereen ja Helsingin välillä](https://tamperemove.fi/fi/reitit/tampere-helsinki.html)
+- [Muutto Tampereen ja Turun välillä](https://tamperemove.fi/fi/reitit/tampere-turku.html)
+- [Muutto Tampereen ja Jyväskylän välillä](https://tamperemove.fi/fi/reitit/tampere-jyvaskyla.html)
+- [Muutto Tampereen ja Hämeenlinnan välillä](https://tamperemove.fi/fi/reitit/tampere-hameenlinna.html)
+- [Muutto Tampereen ja Porin välillä](https://tamperemove.fi/fi/reitit/tampere-pori.html)
+- [Muutto Tampereen ja Lahden välillä](https://tamperemove.fi/fi/reitit/tampere-lahti.html)
+- [Poismuutto vuokra-asunnosta](https://tamperemove.fi/fi/oppaat/vuokra-asunnosta-poismuutto.html)
+- [Näin pakkaat muuttoon](https://tamperemove.fi/fi/oppaat/pakkausohje.html)
+- [Muutto talvella](https://tamperemove.fi/fi/oppaat/talvimuutto.html)
+- [Muutto Tampereelle: ensimmäiset kaksi viikkoa](https://tamperemove.fi/fi/oppaat/muutto-tampereelle.html)
+- [Yksiön muutto](https://tamperemove.fi/fi/oppaat/yksion-muutto.html)
+- [Pesukoneen kuljetus](https://tamperemove.fi/fi/oppaat/pesukoneen-kuljetus.html)
+- [Mahtuuko sohva sisään?](https://tamperemove.fi/fi/oppaat/mahtuuko-sohva.html)
+- [Muutto vuokranantajan mukaan](https://tamperemove.fi/fi/vuokranantajat/)
+- [Muutto-oppaat ja työkalut](https://tamperemove.fi/fi/oppaat/)
+- [Sopimusehdot](https://tamperemove.fi/fi/ehdot.html)
+- [Varaa muutto tekoälyavustajan avulla](https://tamperemove.fi/fi/tekoalyavustajat.html)
+- [Sivukartta](https://tamperemove.fi/fi/sivukartta.html)
